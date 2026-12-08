@@ -1,0 +1,3002 @@
+[
+    {
+        "id": 1,
+        "title": "Web-Based Inventory Management System for a Bakeshop in Talisay City",
+        "authors": "Michelle C. Gatuslao, Neil S. Nava",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 2,
+        "title": "Supply Management System for a Hardware Store",
+        "authors": "Katrina O. Cordova",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 3,
+        "title": "Web-Based Inventory and Sales Management System for a Pharmacy",
+        "authors": "Ivan P. Estrella",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 4,
+        "title": "Inventory Management System for a School Canteen",
+        "authors": "Jerome E. Hilado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2020,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 5,
+        "title": "Stock Monitoring System for a Construction Supply Business",
+        "authors": "Hazel F. Tabanao, Ruben I. Cordova",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 6,
+        "title": "Point of Sale System for a Convenience Store",
+        "authors": "Camille P. Agustin",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 7,
+        "title": "Web-Based Enrollment Management System for Senior High School",
+        "authors": "Jerome Q. Alvarez",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 8,
+        "title": "Web-Based Reservation System for a Printing Press",
+        "authors": "Carlo L. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 9,
+        "title": "Asset Tracking System for a Barangay Health Station",
+        "authors": "Michelle F. Cordova",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 10,
+        "title": "Scholarship Application System for a Boarding House Business",
+        "authors": "Jessa F. Gatuslao, Francis P. Delgado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 11,
+        "title": "Library Management System for a Veterinary Clinic",
+        "authors": "Allan V. Espinosa",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 12,
+        "title": "Record Management System for a Bakeshop Chain",
+        "authors": "Dave D. Cordova, Mary Grace Q. Gatuslao",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 13,
+        "title": "Web-Based Student Information System for a Water Refilling Station",
+        "authors": "Ruben F. Fuentes, Ruben Q. Fuentes",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 14,
+        "title": "Attendance Monitoring System Using RFID for a Municipal Health Office",
+        "authors": "Angelica C. Zayco",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 15,
+        "title": "Asset Tracking System for a Poultry Farm",
+        "authors": "Charlene F. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 16,
+        "title": "Complaint Management System for a Private Senior High School",
+        "authors": "Rodel N. Gatuslao",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 17,
+        "title": "Online Enrollment System for a Boarding House Business",
+        "authors": "Rhea K. Ilagan, Dexter G. Quijano",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2020,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 18,
+        "title": "Online Learning Portal for a Sugar Mill District",
+        "authors": "Francis I. Puentevella, Joshua G. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2020,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 19,
+        "title": "Web-Based Grading System for a Daycare Centre",
+        "authors": "Mary Grace A. Cordova, Roxanne W. Cordova",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 20,
+        "title": "Online Enrollment System for a Funeral Service",
+        "authors": "Dexter A. Villanueva, Neil I. Gatuslao",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 21,
+        "title": "Complaint Management System for the Talisay City Hall",
+        "authors": "Niño P. Kilayko",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 22,
+        "title": "Web-Based Feedback and Evaluation System for a Rural Bank",
+        "authors": "Shaira I. Lacson, Rodel B. Uy",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 23,
+        "title": "Online Enrollment System for a Dental Clinic",
+        "authors": "Allan R. Oropesa",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 24,
+        "title": "Payroll Management System for a Public Elementary School",
+        "authors": "Ryan N. Duran",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 25,
+        "title": "Online Appointment Scheduling System for the Talisay City Hall",
+        "authors": "Francis N. Flores, Jonalyn S. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 26,
+        "title": "Record Management System for a Boarding House Business",
+        "authors": "Benjie D. Delgado, Rodel A. Estrella",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 27,
+        "title": "Document Tracking System for a Poultry Farm",
+        "authors": "Camille Q. Quijano",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 28,
+        "title": "Payroll Management System for a Poultry Farm",
+        "authors": "Allan A. Tabanao",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 29,
+        "title": "Queueing Management System for a Resort in Negros Occidental",
+        "authors": "Dave A. Zayco",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 30,
+        "title": "Document Tracking System for a Bakeshop Chain",
+        "authors": "Jessica B. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2020,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 31,
+        "title": "Research Repository System for a Public Elementary School",
+        "authors": "Mylene R. Delgado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 32,
+        "title": "Queueing Management System for a Dental Clinic",
+        "authors": "Jessica G. Severino",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 33,
+        "title": "Web-Based Student Information System for a Public Elementary School",
+        "authors": "Angelica E. Ilagan",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2023,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 34,
+        "title": "Queueing Management System for a Sugar Mill District",
+        "authors": "Michelle V. Alvarez",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 35,
+        "title": "Web-Based Reservation System for a Sugar Mill District",
+        "authors": "Ruben V. Delgado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 36,
+        "title": "Mobile Application for a Veterinary Clinic",
+        "authors": "Jessa A. Montelibano, Jessica G. Cordova",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 37,
+        "title": "Library Management System for the Talisay City Hall",
+        "authors": "Benjie M. Quijano, Analiza X. Fuentes",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 38,
+        "title": "Alumni Tracking System for a Printing Press",
+        "authors": "Niño C. Bacolod, Precious Z. Fuentes",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2020,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 39,
+        "title": "Water Billing System for a Laundry Shop",
+        "authors": "Arvin P. Montelibano, Lovely N. Hilado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 40,
+        "title": "Payroll Management System for a Farmers Cooperative",
+        "authors": "Carlo E. Nava",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 41,
+        "title": "Record Management System for the Talisay City Hall",
+        "authors": "Charlene E. Benedicto",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 42,
+        "title": "Online Enrollment System for a Public Elementary School",
+        "authors": "Analiza U. Agustin",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 43,
+        "title": "Delivery Monitoring System for a Funeral Service",
+        "authors": "Carlo Q. Kilayko, Trisha V. Jalbuena",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 44,
+        "title": "Queueing Management System for the Talisay City Hall",
+        "authors": "Rodel E. Alvarez, Shaira M. Duran",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 45,
+        "title": "Record Management System for a Farmers Cooperative",
+        "authors": "Rodel W. Hilado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 46,
+        "title": "Web-Based Grading System for a Municipal Health Office",
+        "authors": "Shaira A. Flores",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 47,
+        "title": "Sales and Billing System for a Public Elementary School",
+        "authors": "Niño K. Bacolod",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 48,
+        "title": "Web-Based Grading System for a Dental Clinic",
+        "authors": "Trisha T. Uy",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 49,
+        "title": "Online Learning Portal for a Private Senior High School",
+        "authors": "Ruben T. Gatuslao, Ruben F. Fuentes",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 50,
+        "title": "Queueing Management System for a Motorcycle Parts Dealer",
+        "authors": "Jessa H. Kilayko",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2021,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 51,
+        "title": "Water Billing System for a Rural Bank",
+        "authors": "Ruben D. Espinosa, Allan G. Flores",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2022,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 52,
+        "title": "Clinic Information System for a Dental Clinic",
+        "authors": "Rhea U. Benedicto, Neil P. Hilado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 53,
+        "title": "Sales and Billing System for a Motorcycle Parts Dealer",
+        "authors": "Trisha O. Duran",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 54,
+        "title": "Web-Based Reservation System for a Rural Bank",
+        "authors": "Arvin Y. Estrella, Benjie R. Villanueva",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 55,
+        "title": "Delivery Monitoring System for a Water Refilling Station",
+        "authors": "Kenneth W. Jalbuena",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2018,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 56,
+        "title": "Library Management System for a Daycare Centre",
+        "authors": "Kim J. Benedicto, Hazel V. Kilayko",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 57,
+        "title": "Library Management System for a Farmers Cooperative",
+        "authors": "Arvin E. Delgado",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 58,
+        "title": "Alumni Tracking System for a Public Elementary School",
+        "authors": "Mylene H. Gatuslao, Carlo F. Agustin",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2025,
+        "adviser": "Rolan P. Gelacio, MIT"
+    },
+    {
+        "id": 59,
+        "title": "Asset Tracking System for a Sugar Mill District",
+        "authors": "Joshua M. Benedicto",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 60,
+        "title": "Sales and Billing System for a Municipal Health Office",
+        "authors": "Dianne G. Nava",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2019,
+        "adviser": "Dennis G. Alcantara, MIT"
+    },
+    {
+        "id": 61,
+        "title": "Delivery Monitoring System for a Resort in Negros Occidental",
+        "authors": "Dianne O. Montelibano",
+        "college": "College of Computer Studies",
+        "college_code": "CCS",
+        "subject_area": "Information Systems",
+        "year": 2024,
+        "adviser": "Maricel B. Hinolan, MSCS"
+    },
+    {
+        "id": 62,
+        "title": "Determinants of Savings Behaviour Among Hardware Retailers in Bacolod City",
+        "authors": "Kim Q. Oropesa",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 63,
+        "title": "Social Media Marketing Effectiveness Among Sugarcane Planters",
+        "authors": "Mary Grace U. Gatuslao",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2024,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 64,
+        "title": "Social Media Marketing Effectiveness Among Accounting Graduates",
+        "authors": "Joshua B. Hilado, Ryan E. Cordova",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2019,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 65,
+        "title": "Digital Payment Adoption Among Food Service Establishments",
+        "authors": "Kim M. Nava",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 66,
+        "title": "Compliance with Internal Control Procedures Among Public Market Vendors",
+        "authors": "Joshua K. Estrella",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 67,
+        "title": "Employee Retention Practices of Sugarcane Planters",
+        "authors": "Charlene W. Ramos",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 68,
+        "title": "Working Capital Management Practices of Accounting Graduates",
+        "authors": "Ruben E. Fuentes, Ryan B. Severino",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2019,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 69,
+        "title": "Employee Retention Practices of Poultry Raisers",
+        "authors": "Jomar U. Duran",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 70,
+        "title": "Financial Literacy of Sugarcane Planters in Negros Occidental",
+        "authors": "Rhea P. Gatuslao",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 71,
+        "title": "Determinants of Savings Behaviour Among Hotel and Restaurant Employees",
+        "authors": "Carlo L. Flores",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 72,
+        "title": "Social Media Marketing Effectiveness Among Retail Pharmacies",
+        "authors": "Shaira Z. Quijano",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2020,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 73,
+        "title": "Tax Compliance Behaviour of Sari-Sari Store Owners",
+        "authors": "Niño V. Cordova",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2021,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 74,
+        "title": "Determinants of Savings Behaviour Among Bakery Owners in Talisay City",
+        "authors": "Francis Q. Zayco",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2019,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 75,
+        "title": "Customer Loyalty Drivers Among Tricycle Operators",
+        "authors": "Ruben N. Lacson, Camille R. Ramos",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 76,
+        "title": "Customer Loyalty Drivers Among Hotel and Restaurant Employees",
+        "authors": "Arvin Q. Kilayko, Dianne A. Tabanao",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 77,
+        "title": "Service Quality and Customer Satisfaction Among Poultry Raisers",
+        "authors": "Rhea K. Uy, Ryan Y. Uy",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 78,
+        "title": "Entrepreneurial Intention Among Online Sellers in Negros Occidental",
+        "authors": "Niño S. Benedicto, Kenneth M. Uy",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2019,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 79,
+        "title": "Digital Payment Adoption Among Barangay Micro Business Enterprises",
+        "authors": "Angelica A. Hilado",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2021,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 80,
+        "title": "Entrepreneurial Intention Among Poultry Raisers",
+        "authors": "Analiza H. Kilayko, Dianne C. Agustin",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 81,
+        "title": "Entrepreneurial Intention Among Tricycle Operators",
+        "authors": "Jomar M. Ybiernas",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2019,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 82,
+        "title": "Working Capital Management Practices of Online Sellers in Negros Occidental",
+        "authors": "Mark Anthony F. Flores, Ryan P. Alvarez",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 83,
+        "title": "Credit Access and Business Growth of Barangay Micro Business Enterprises",
+        "authors": "Kim E. Ramos",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 84,
+        "title": "Leadership Style and Employee Performance in Fisherfolk Associations",
+        "authors": "Katrina V. Ramos, Mylene P. Oropesa",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 85,
+        "title": "Job Satisfaction and Organisational Commitment of Cooperative Members in Bacolod City",
+        "authors": "Jerome P. Alvarez",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 86,
+        "title": "Customer Loyalty Drivers Among Accounting Graduates",
+        "authors": "Precious O. Puentevella, Jomar J. Severino",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 87,
+        "title": "Entrepreneurial Intention Among Food Service Establishments",
+        "authors": "Nicole C. Ybiernas, Benjie F. Oropesa",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 88,
+        "title": "Entrepreneurial Intention Among Retail Pharmacies",
+        "authors": "Angelica C. Delgado",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 89,
+        "title": "Determinants of Savings Behaviour Among Food Service Establishments",
+        "authors": "Jessa N. Espinosa, Ryan B. Duran",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2023,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 90,
+        "title": "Tax Compliance Behaviour of Public Market Vendors",
+        "authors": "Lovely L. Cuenca",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 91,
+        "title": "Business Continuity Planning of Lending Institutions in Western Visayas",
+        "authors": "Kenneth M. Nava",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 92,
+        "title": "Customer Loyalty Drivers Among Bakery Owners in Talisay City",
+        "authors": "Allan M. Severino, Edgar T. Montelibano",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2020,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 93,
+        "title": "Service Quality and Customer Satisfaction Among Sari-Sari Store Owners",
+        "authors": "Mary Grace E. Benedicto, Ivan N. Ybiernas",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 94,
+        "title": "Leadership Style and Employee Performance in Hotel and Restaurant Employees",
+        "authors": "Francis X. Alvarez",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2024,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 95,
+        "title": "Credit Access and Business Growth of Retail Pharmacies",
+        "authors": "Niño O. Ybiernas, Michelle I. Tabanao",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2021,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 96,
+        "title": "Social Media Marketing Effectiveness Among Tricycle Operators",
+        "authors": "Charlene I. Montelibano, Jerome L. Ilagan",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2020,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 97,
+        "title": "Inventory Practices and Profitability of Tricycle Operators",
+        "authors": "Rodel Y. Lacson",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2024,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 98,
+        "title": "Credit Access and Business Growth of Accounting Graduates",
+        "authors": "Kenneth H. Bacolod",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2020,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 99,
+        "title": "Credit Access and Business Growth of Handicraft Producers",
+        "authors": "Precious O. Montelibano",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 100,
+        "title": "Costing Practices and Pricing Decisions of Sari-Sari Store Owners",
+        "authors": "Shaira Z. Hilado, Analiza H. Flores",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 101,
+        "title": "Job Satisfaction and Organisational Commitment of Online Sellers in Negros Occidental",
+        "authors": "Nicole V. Uy, Dexter G. Bacolod",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2025,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 102,
+        "title": "Job Satisfaction and Organisational Commitment of Fisherfolk Associations",
+        "authors": "Lovely Y. Montelibano, Shaira B. Puentevella",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2021,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 103,
+        "title": "Employee Retention Practices of Food Service Establishments",
+        "authors": "Niño C. Gatuslao, Mark Anthony E. Flores",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2021,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 104,
+        "title": "Costing Practices and Pricing Decisions of Food Service Establishments",
+        "authors": "Kim R. Ramos, Analiza H. Ilagan",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 105,
+        "title": "Compliance with Internal Control Procedures Among Cooperative Members in Bacolod City",
+        "authors": "Rhea I. Tabanao",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 106,
+        "title": "Employee Retention Practices of Hotel and Restaurant Employees",
+        "authors": "Trisha Q. Severino",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2022,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 107,
+        "title": "Business Continuity Planning of Public Market Vendors",
+        "authors": "Mark Anthony G. Flores, Arvin Q. Kilayko",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2020,
+        "adviser": "Noel A. Bascon, DBA"
+    },
+    {
+        "id": 108,
+        "title": "Supply Chain Disruption and Resilience of Poultry Raisers",
+        "authors": "Angelica B. Nava",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Grace L. Montinola, MBA"
+    },
+    {
+        "id": 109,
+        "title": "Credit Access and Business Growth of Lending Institutions in Western Visayas",
+        "authors": "Arvin Y. Quijano, Roxanne G. Delgado",
+        "college": "College of Business Management and Accountancy",
+        "college_code": "CBMA",
+        "subject_area": "Business and Management",
+        "year": 2018,
+        "adviser": "Evelyn T. Sarabia, CPA, MBA"
+    },
+    {
+        "id": 110,
+        "title": "Stress and Coping Mechanisms of Kindergarten Pupils",
+        "authors": "Niño U. Ramos, Jomar Y. Cuenca",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2021,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 111,
+        "title": "Stress and Coping Mechanisms of Grade 6 Pupils in Rural Schools",
+        "authors": "Dexter B. Fuentes, Mark Anthony B. Benedicto",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 112,
+        "title": "Reading Comprehension Level of Pre-Service Teachers",
+        "authors": "Hazel K. Cuenca",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2023,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 113,
+        "title": "Attitude Towards Mother Tongue Instruction Among Teacher Education Students",
+        "authors": "Angelica Q. Delgado",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 114,
+        "title": "Gamified Instruction and Retention Among Grade 4 Pupils",
+        "authors": "Charlene G. Ybiernas",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 115,
+        "title": "Stress and Coping Mechanisms of Elementary Pupils in Multigrade Classes",
+        "authors": "Lovely O. Agustin",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 116,
+        "title": "Study Habits and Achievement of Grade 4 Pupils",
+        "authors": "Rhea Z. Oropesa",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2025,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 117,
+        "title": "Reading Comprehension Level of Senior High School STEM Students",
+        "authors": "Mark Anthony X. Gatuslao",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 118,
+        "title": "Effectiveness of Contextualised Learning Materials Among Pre-Service Teachers",
+        "authors": "Mary Grace A. Flores",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 119,
+        "title": "Gamified Instruction and Retention Among Senior High School STEM Students",
+        "authors": "Kenneth W. Jalbuena, Jonalyn Q. Montelibano",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2023,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 120,
+        "title": "Classroom Management Practices of Grade 6 Pupils in Rural Schools",
+        "authors": "Jessica Q. Gatuslao",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 121,
+        "title": "Attitude Towards Mother Tongue Instruction Among Grade 7 Learners in Talisay City",
+        "authors": "Camille Y. Benedicto",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2023,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 122,
+        "title": "Parental Involvement and Pupil Achievement in Teacher Education Students",
+        "authors": "Dexter X. Gatuslao, Charlene R. Alvarez",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 123,
+        "title": "Self-Efficacy and Academic Performance of Mathematics Teachers in Secondary Schools",
+        "authors": "Dianne J. Agustin",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2025,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 124,
+        "title": "Academic Procrastination Among ALS Learners",
+        "authors": "Lovely H. Lacson",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 125,
+        "title": "Academic Procrastination Among Public School Teachers in Talisay City",
+        "authors": "Lovely N. Tabanao",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 126,
+        "title": "Stress and Coping Mechanisms of Science Teachers in Public Schools",
+        "authors": "Roxanne V. Delgado, Analiza I. Oropesa",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 127,
+        "title": "Gamified Instruction and Retention Among Grade 10 Learners in Negros Occidental",
+        "authors": "Lovely R. Oropesa",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 128,
+        "title": "Effectiveness of Contextualised Learning Materials Among ALS Learners",
+        "authors": "Charlene V. Gatuslao, Mark Anthony I. Oropesa",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 129,
+        "title": "Science Process Skills of Science Teachers in Public Schools",
+        "authors": "Mark Anthony P. Fuentes",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 130,
+        "title": "Parental Involvement and Pupil Achievement in Public School Teachers in Talisay City",
+        "authors": "Michelle W. Flores, Allan I. Puentevella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2025,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 131,
+        "title": "Parental Involvement and Pupil Achievement in Grade 7 Learners in Talisay City",
+        "authors": "Camille T. Quijano, Jessa X. Quijano",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 132,
+        "title": "Classroom Management Practices of Senior High School STEM Students",
+        "authors": "Precious W. Hilado, Precious O. Oropesa",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 133,
+        "title": "Gamified Instruction and Retention Among Beginning Teachers in District I",
+        "authors": "Niño N. Estrella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 134,
+        "title": "Academic Procrastination Among Kindergarten Pupils",
+        "authors": "Hazel Z. Villanueva, Ruben F. Alvarez",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 135,
+        "title": "Teaching Competence and Learner Achievement Among Mathematics Teachers in Secondary Schools",
+        "authors": "Jessa C. Zayco",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 136,
+        "title": "Effectiveness of Contextualised Learning Materials Among Teacher Education Students",
+        "authors": "Mary Grace M. Fuentes, Mary Grace B. Ilagan",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2025,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 137,
+        "title": "Stress and Coping Mechanisms of Grade 10 Learners in Negros Occidental",
+        "authors": "Roxanne Q. Jalbuena",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 138,
+        "title": "Learning Styles and Performance in Mathematics of Teacher Education Students",
+        "authors": "Camille X. Uy",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 139,
+        "title": "Self-Efficacy and Academic Performance of Grade 10 Learners in Negros Occidental",
+        "authors": "Francis N. Hilado",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 140,
+        "title": "Science Process Skills of Kindergarten Pupils",
+        "authors": "Kim K. Hilado, Dianne Z. Jalbuena",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 141,
+        "title": "Self-Efficacy and Academic Performance of Elementary Pupils in Multigrade Classes",
+        "authors": "Jessica Y. Bacolod",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2023,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 142,
+        "title": "Writing Proficiency of Senior High School STEM Students",
+        "authors": "Hazel R. Benedicto",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 143,
+        "title": "Attitude Towards Mother Tongue Instruction Among Elementary Pupils in Multigrade Classes",
+        "authors": "Carlo N. Ybiernas, Arvin T. Flores",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 144,
+        "title": "Self-Efficacy and Academic Performance of Grade 7 Learners in Talisay City",
+        "authors": "Charlene Y. Puentevella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 145,
+        "title": "Motivation and Engagement of Grade 11 Learners in Modular Learning",
+        "authors": "Allan X. Uy",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 146,
+        "title": "Classroom Management Practices of Grade 11 Learners",
+        "authors": "Mylene X. Nava, Analiza M. Ilagan",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 147,
+        "title": "Motivation and Engagement of Pre-Service Teachers in Modular Learning",
+        "authors": "Rhea P. Puentevella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 148,
+        "title": "Mathematical Problem-Solving Skills of Grade 7 Learners in Talisay City",
+        "authors": "Edgar I. Fuentes, Mylene M. Montelibano",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2024,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 149,
+        "title": "Reading Comprehension Level of Grade 10 Learners in Negros Occidental",
+        "authors": "Jessica E. Zayco",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 150,
+        "title": "Gamified Instruction and Retention Among Kindergarten Pupils",
+        "authors": "Mylene R. Ramos",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 151,
+        "title": "Difficulties in Teaching Araling Panlipunan Among Grade 6 Pupils in Rural Schools",
+        "authors": "Angelica J. Ilagan, Kim J. Lacson",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 152,
+        "title": "Study Habits and Achievement of Senior High School STEM Students",
+        "authors": "Analiza E. Villanueva",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 153,
+        "title": "Science Process Skills of Grade 7 Learners in Talisay City",
+        "authors": "Benjie W. Lacson, Shaira Z. Duran",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2020,
+        "adviser": "Dr. Teresita C. Ledesma"
+    },
+    {
+        "id": 154,
+        "title": "Teaching Competence and Learner Achievement Among Grade 10 Learners in Negros Occidental",
+        "authors": "Neil B. Delgado, Allan Q. Estrella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2025,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 155,
+        "title": "Study Habits and Achievement of Teacher Education Students",
+        "authors": "Jerome K. Alvarez, Jonalyn H. Gatuslao",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2019,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 156,
+        "title": "Technology Integration Readiness of Kindergarten Pupils",
+        "authors": "Jerome C. Zayco, Benjie B. Ramos",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2022,
+        "adviser": "Dr. Ramon B. Yusay"
+    },
+    {
+        "id": 157,
+        "title": "Writing Proficiency of Kindergarten Pupils",
+        "authors": "Michelle P. Estrella",
+        "college": "College of Education",
+        "college_code": "COED",
+        "subject_area": "Education",
+        "year": 2018,
+        "adviser": "Jocelyn A. Bedoya, EdD"
+    },
+    {
+        "id": 158,
+        "title": "Larvicidal Potential of Commercial Fishponds Against Aedes aegypti",
+        "authors": "Analiza H. Estrella, Nicole B. Bacolod",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2025,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 159,
+        "title": "Diversity of Macroinvertebrates in Oregano",
+        "authors": "Allan D. Nava",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2020,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 160,
+        "title": "Larvicidal Potential of Lagundi Against Aedes aegypti",
+        "authors": "Jonalyn N. Gatuslao",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 161,
+        "title": "Solid Waste Characterisation in Banana Peel",
+        "authors": "Allan M. Fuentes, Analiza F. Quijano",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 162,
+        "title": "Mycoflora Associated with Kakawate",
+        "authors": "Dexter B. Agustin, Trisha S. Hilado",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 163,
+        "title": "Coliform Levels in Drinking Water Sources of Commercial Fishponds",
+        "authors": "Ryan U. Ybiernas",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2022,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 164,
+        "title": "Water Quality Assessment of Guava",
+        "authors": "Jomar H. Severino, Jonalyn C. Zayco",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2018,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 165,
+        "title": "Phytochemical Screening of Rice Fields in Silay City Leaf Extract",
+        "authors": "Nicole O. Alvarez, Roxanne V. Flores",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 166,
+        "title": "Antioxidant Capacity of Sugarcane Farmlands in Negros Occidental",
+        "authors": "Jessica Q. Puentevella, Neil H. Espinosa",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2020,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 167,
+        "title": "Coliform Levels in Drinking Water Sources of Banana Peel",
+        "authors": "Allan Z. Ilagan",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 168,
+        "title": "Mathematical Modelling of Dengue Incidence in Barangay Zone 12, Talisay City",
+        "authors": "Edgar X. Ilagan, Charlene X. Ramos",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2020,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 169,
+        "title": "Coliform Levels in Drinking Water Sources of Lagundi",
+        "authors": "Precious N. Espinosa",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 170,
+        "title": "Proximate Composition of Sugarcane Farmlands in Negros Occidental",
+        "authors": "Ryan R. Quijano",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 171,
+        "title": "Mycoflora Associated with the Talisay River",
+        "authors": "Neil Y. Oropesa",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2018,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 172,
+        "title": "Antioxidant Capacity of Commercial Fishponds",
+        "authors": "Mylene M. Tabanao",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2023,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 173,
+        "title": "Coliform Levels in Drinking Water Sources of Sugarcane Farmlands in Negros Occidental",
+        "authors": "Charlene S. Ramos",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2019,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 174,
+        "title": "Heavy Metal Concentration in the Talisay River",
+        "authors": "Ivan G. Gatuslao, Ivan J. Delgado",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2020,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 175,
+        "title": "Lead Content of Selected Papaya",
+        "authors": "Niño U. Oropesa, Kenneth N. Gatuslao",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 176,
+        "title": "Diversity of Macroinvertebrates in Rice Fields in Silay City",
+        "authors": "Jerome N. Lacson, Rodel L. Zayco",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 177,
+        "title": "Antioxidant Capacity of Carbonised Rice Hull",
+        "authors": "Dexter K. Lacson, Jomar M. Villanueva",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2022,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 178,
+        "title": "Larvicidal Potential of Vermicast Against Aedes aegypti",
+        "authors": "Joshua X. Agustin, Ruben C. Hilado",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2020,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 179,
+        "title": "Soil Fertility Status of Banana Peel",
+        "authors": "Carlo M. Bacolod, Jonalyn D. Alvarez",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2025,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 180,
+        "title": "Antibacterial Activity of Tawa-Tawa Extract Against Escherichia coli",
+        "authors": "Michelle U. Agustin, Jomar D. Fuentes",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 181,
+        "title": "Solid Waste Characterisation in Carbonised Rice Hull",
+        "authors": "Mylene E. Nava",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2019,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 182,
+        "title": "Effect of Neem on Seed Germination of Mung Bean",
+        "authors": "Mark Anthony D. Espinosa",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2018,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 183,
+        "title": "Mycoflora Associated with Vermicast",
+        "authors": "Mark Anthony O. Cordova",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 184,
+        "title": "Effect of Selected Public Schools in Talisay City on Seed Germination of Mung Bean",
+        "authors": "Ivan X. Ybiernas",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2025,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 185,
+        "title": "Mathematical Modelling of Dengue Incidence in Banana Peel",
+        "authors": "Jessa O. Zayco",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2019,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 186,
+        "title": "Lead Content of Selected Banana Peel",
+        "authors": "Ruben E. Ybiernas",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2018,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 187,
+        "title": "Solid Waste Characterisation in Selected Public Schools in Talisay City",
+        "authors": "Jerome M. Espinosa",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2019,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 188,
+        "title": "Lead Content of Selected Oregano",
+        "authors": "Jerome Z. Alvarez, Kim H. Jalbuena",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 189,
+        "title": "Soil Fertility Status of Neem",
+        "authors": "Edgar O. Zayco, Arvin R. Ilagan",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 190,
+        "title": "Proximate Composition of Oregano",
+        "authors": "Roxanne C. Quijano, Arvin S. Ybiernas",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2025,
+        "adviser": "Dr. Jose Rafael M. Lacson"
+    },
+    {
+        "id": 191,
+        "title": "Heavy Metal Concentration in Oregano",
+        "authors": "Allan J. Agustin",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 192,
+        "title": "Phytochemical Screening of the Guimaras Strait Coastline Leaf Extract",
+        "authors": "Shaira Y. Montelibano, Rhea M. Alvarez",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2022,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 193,
+        "title": "Phytochemical Screening of Banana Peel Leaf Extract",
+        "authors": "Katrina V. Cordova, Dave J. Benedicto",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2022,
+        "adviser": "Dr. Analyn V. Araneta"
+    },
+    {
+        "id": 194,
+        "title": "Water Quality Assessment of Tawa-Tawa",
+        "authors": "Jessa P. Villanueva",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2024,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 195,
+        "title": "Soil Fertility Status of Sampaloc",
+        "authors": "Ryan C. Lacson, Hazel J. Severino",
+        "college": "College of Arts and Sciences",
+        "college_code": "CAS",
+        "subject_area": "Natural Sciences",
+        "year": 2021,
+        "adviser": "Lito B. Tupas, MS"
+    },
+    {
+        "id": 196,
+        "title": "Acceptability of a Rice Hull Carboniser",
+        "authors": "Angelica H. Severino, Shaira S. Quijano",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2018,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 197,
+        "title": "Acceptability of a Bamboo Splitting Machine",
+        "authors": "Jessa N. Benedicto, Charlene L. Agustin",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 198,
+        "title": "Development and Evaluation of a Low-Cost Electrical Wiring Trainer",
+        "authors": "Shaira V. Duran, Jessa W. Cordova",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2024,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 199,
+        "title": "Improvised Coconut Husk Decorticator for Technology Laboratory Instruction",
+        "authors": "Dexter C. Tabanao, Neil U. Agustin",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2024,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 200,
+        "title": "Utilisation of Sugarcane Juice Extractor as an Alternative Material",
+        "authors": "Jessica D. Montelibano, Hazel S. Ilagan",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2019,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 201,
+        "title": "Productivity Assessment of a Rice Hull Carboniser",
+        "authors": "Shaira X. Gatuslao, Rhea T. Alvarez",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2025,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 202,
+        "title": "Performance Evaluation of a Sugarcane Juice Extractor",
+        "authors": "Joshua E. Estrella, Jonalyn X. Cordova",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2021,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 203,
+        "title": "Acceptability of a Cassava Granulator",
+        "authors": "Edgar A. Bacolod, Joshua Y. Kilayko",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2019,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 204,
+        "title": "Utilisation of Low-Cost Electrical Wiring Trainer as an Alternative Material",
+        "authors": "Dexter J. Nava",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2018,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 205,
+        "title": "Design and Fabrication of a Pedal-Operated Corn Sheller",
+        "authors": "Neil N. Villanueva, Francis S. Bacolod",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2022,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 206,
+        "title": "Utilisation of Coconut Husk Decorticator as an Alternative Material",
+        "authors": "Shaira I. Ilagan, Rodel D. Gatuslao",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 207,
+        "title": "Improvised Cassava Granulator for Technology Laboratory Instruction",
+        "authors": "Kim Q. Quijano",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2021,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 208,
+        "title": "Improvised Bamboo Splitting Machine for Technology Laboratory Instruction",
+        "authors": "Precious S. Cuenca",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2021,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 209,
+        "title": "Acceptability of a Charcoal Briquette Moulder",
+        "authors": "Neil A. Agustin, Lovely U. Nava",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2019,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 210,
+        "title": "Productivity Assessment of a Motorised Fish Scaler",
+        "authors": "Analiza U. Montelibano",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 211,
+        "title": "Development and Evaluation of a Solar Food Dehydrator",
+        "authors": "Precious E. Tabanao, Niño T. Bacolod",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2025,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 212,
+        "title": "Acceptability of a Solar Food Dehydrator",
+        "authors": "Nicole K. Bacolod",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2024,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 213,
+        "title": "Development and Evaluation of a Cassava Granulator",
+        "authors": "Dexter S. Agustin",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2023,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 214,
+        "title": "Improvised Charcoal Briquette Moulder for Technology Laboratory Instruction",
+        "authors": "Kim P. Uy, Mylene S. Ramos",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2022,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 215,
+        "title": "Improvised Motorised Fish Scaler for Technology Laboratory Instruction",
+        "authors": "Angelica J. Agustin",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 216,
+        "title": "Utilisation of Multipurpose Woodworking Bench as an Alternative Material",
+        "authors": "Dave B. Villanueva, Allan N. Tabanao",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2023,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 217,
+        "title": "Performance Evaluation of a Plastic Bottle Shredder",
+        "authors": "Kenneth T. Gatuslao",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2023,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 218,
+        "title": "Acceptability of a Multipurpose Woodworking Bench",
+        "authors": "Michelle G. Quijano",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 219,
+        "title": "Performance Evaluation of a Charcoal Briquette Moulder",
+        "authors": "Jessa B. Hilado",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2018,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 220,
+        "title": "Productivity Assessment of a Bamboo Splitting Machine",
+        "authors": "Precious P. Cordova, Dave T. Ilagan",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2019,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 221,
+        "title": "Improvised Low-Cost Electrical Wiring Trainer for Technology Laboratory Instruction",
+        "authors": "Jonalyn K. Duran",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2024,
+        "adviser": "Ferdinand C. Villarosa, MAIE"
+    },
+    {
+        "id": 222,
+        "title": "Acceptability of a Low-Cost Electrical Wiring Trainer",
+        "authors": "Rhea R. Ramos, Jonalyn W. Quijano",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2023,
+        "adviser": "Engr. Allan D. Jalandoni"
+    },
+    {
+        "id": 223,
+        "title": "Performance Evaluation of a Multipurpose Woodworking Bench",
+        "authors": "Dianne X. Lacson, Precious D. Uy",
+        "college": "College of Industrial Technology",
+        "college_code": "CIT",
+        "subject_area": "Industrial Technology",
+        "year": 2020,
+        "adviser": "Engr. Nestor P. Bayona"
+    },
+    {
+        "id": 224,
+        "title": "Rehabilitation Programme Participation Among Criminology Students",
+        "authors": "Kenneth E. Quijano, Hazel I. Agustin",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 225,
+        "title": "Traffic Violation Patterns in Out-of-School Youth",
+        "authors": "Shaira D. Agustin, Roxanne V. Gatuslao",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2023,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 226,
+        "title": "Compliance with Barangay Protection Orders in Security Guards in Commercial Establishments",
+        "authors": "Trisha P. Ramos",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2024,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 227,
+        "title": "Compliance with Barangay Protection Orders in Market Vendors",
+        "authors": "Shaira Z. Lacson",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 228,
+        "title": "Compliance with Barangay Protection Orders in Police Officers in Negros Occidental",
+        "authors": "Arvin S. Zayco",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 229,
+        "title": "Disaster Preparedness of Criminology Students",
+        "authors": "Katrina E. Villanueva",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 230,
+        "title": "Public Trust in Law Enforcement Among Tricycle Drivers in Talisay City",
+        "authors": "Jonalyn D. Montelibano, Rodel W. Quijano",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 231,
+        "title": "Work-Related Stress Among Bantay Dagat Volunteers",
+        "authors": "Mary Grace S. Bacolod",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2022,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 232,
+        "title": "Compliance with Barangay Protection Orders in Barangay Officials in District II",
+        "authors": "Edgar H. Flores, Niño Y. Cordova",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2018,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 233,
+        "title": "Crime Prevention Awareness Among Bantay Dagat Volunteers",
+        "authors": "Michelle A. Villanueva",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2022,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 234,
+        "title": "Cybercrime Awareness Among Tricycle Drivers in Talisay City",
+        "authors": "Angelica Z. Ramos",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 235,
+        "title": "Juvenile Delinquency Risk Factors Among Barangay Officials in District II",
+        "authors": "Charlene Z. Estrella",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2019,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 236,
+        "title": "Public Trust in Law Enforcement Among Residents of a Coastal Barangay",
+        "authors": "Analiza X. Jalbuena",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2024,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 237,
+        "title": "Cybercrime Awareness Among Police Officers in Negros Occidental",
+        "authors": "Roxanne F. Tabanao",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 238,
+        "title": "Crime Prevention Awareness Among Persons Deprived of Liberty in a City Jail",
+        "authors": "Dexter B. Cuenca",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2024,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 239,
+        "title": "Public Trust in Law Enforcement Among Market Vendors",
+        "authors": "Neil L. Tabanao",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2022,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 240,
+        "title": "Community Policing Effectiveness as Perceived by Barangay Tanods in Talisay City",
+        "authors": "Kenneth K. Severino, Dave K. Kilayko",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 241,
+        "title": "Juvenile Delinquency Risk Factors Among Criminology Students",
+        "authors": "Michelle W. Cuenca",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2024,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 242,
+        "title": "Compliance with Barangay Protection Orders in Barangay Tanods in Talisay City",
+        "authors": "Allan W. Gatuslao",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2020,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 243,
+        "title": "Gender Sensitivity Training Needs of Police Officers in Negros Occidental",
+        "authors": "Benjie Z. Cuenca",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Jenny Rose A. Panes, MSCJ"
+    },
+    {
+        "id": 244,
+        "title": "Traffic Violation Patterns in Persons Deprived of Liberty in a City Jail",
+        "authors": "Camille B. Cuenca",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2019,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 245,
+        "title": "Juvenile Delinquency Risk Factors Among Persons Deprived of Liberty in a City Jail",
+        "authors": "Rhea Q. Cuenca, Kenneth E. Lacson",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2024,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 246,
+        "title": "Disaster Preparedness of Barangay Officials in District II",
+        "authors": "Shaira X. Espinosa, Jerome S. Tabanao",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 247,
+        "title": "Disaster Preparedness of Tricycle Drivers in Talisay City",
+        "authors": "Arvin U. Severino",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2022,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 248,
+        "title": "Compliance with Barangay Protection Orders in Out-of-School Youth",
+        "authors": "Rodel J. Estrella",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2020,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 249,
+        "title": "Compliance with Barangay Protection Orders in Senior High School Learners",
+        "authors": "Francis D. Lacson",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 250,
+        "title": "Traffic Violation Patterns in Barangay Officials in District II",
+        "authors": "Katrina P. Flores",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2025,
+        "adviser": "Atty. Ruel S. Magbanua"
+    },
+    {
+        "id": 251,
+        "title": "Community Policing Effectiveness as Perceived by Police Officers in Negros Occidental",
+        "authors": "Charlene G. Kilayko",
+        "college": "College of Criminal Justice Education",
+        "college_code": "CCJ",
+        "subject_area": "Criminal Justice",
+        "year": 2021,
+        "adviser": "Dr. Cesar O. Dalisay"
+    },
+    {
+        "id": 252,
+        "title": "Photovoltaic System Sizing for the Matab-ang River Watershed",
+        "authors": "Camille J. Agustin, Lovely O. Puentevella",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Arnel T. Suarez, MSME"
+    },
+    {
+        "id": 253,
+        "title": "Pavement Condition Survey of the Bacolod-Talisay Road Corridor",
+        "authors": "Ruben X. Bacolod",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2018,
+        "adviser": "Engr. Paulo R. Benedicto, MSCE"
+    },
+    {
+        "id": 254,
+        "title": "Design of a Rainwater Harvesting System for a Public Market Complex",
+        "authors": "Dianne X. Agustin",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2025,
+        "adviser": "Engr. Arnel T. Suarez, MSME"
+    },
+    {
+        "id": 255,
+        "title": "Pavement Condition Survey of a Coastal Barangay in Talisay City",
+        "authors": "Charlene W. Hilado, Edgar I. Villanueva",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2018,
+        "adviser": "Engr. Paulo R. Benedicto, MSCE"
+    },
+    {
+        "id": 256,
+        "title": "Energy Audit of Crushed Ceramic Tiles",
+        "authors": "Jerome V. Hilado, Precious Y. Estrella",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Paulo R. Benedicto, MSCE"
+    },
+    {
+        "id": 257,
+        "title": "Wastewater Treatment Feasibility for a Municipal Slaughterhouse",
+        "authors": "Angelica L. Ybiernas",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2018,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 258,
+        "title": "Slope Stability Analysis of the Bacolod-Talisay Road Corridor",
+        "authors": "Joshua B. Gatuslao, Kenneth O. Tabanao",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2020,
+        "adviser": "Engr. Arnel T. Suarez, MSME"
+    },
+    {
+        "id": 259,
+        "title": "Design of a Rainwater Harvesting System for the Bacolod-Talisay Road Corridor",
+        "authors": "Benjie W. Quijano, Mylene U. Agustin",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2024,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 260,
+        "title": "Pavement Condition Survey of a Sugar Central Compound",
+        "authors": "Precious K. Bacolod, Mark Anthony F. Tabanao",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 261,
+        "title": "Wastewater Treatment Feasibility for a Public Market Complex",
+        "authors": "Jessica X. Kilayko",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2018,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 262,
+        "title": "Photovoltaic System Sizing for Bagasse Ash",
+        "authors": "Mylene F. Oropesa",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Arnel T. Suarez, MSME"
+    },
+    {
+        "id": 263,
+        "title": "Flood Hazard Mapping of a Municipal Slaughterhouse",
+        "authors": "Mylene X. Quijano, Allan C. Kilayko",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2020,
+        "adviser": "Engr. Arnel T. Suarez, MSME"
+    },
+    {
+        "id": 264,
+        "title": "Energy Audit of Bagasse Ash",
+        "authors": "Carlo F. Severino",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2022,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 265,
+        "title": "Slope Stability Analysis of a Campus Academic Building",
+        "authors": "Lovely F. Estrella",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 266,
+        "title": "Traffic Impact Assessment of Coconut Coir",
+        "authors": "Angelica D. Ybiernas, Francis D. Oropesa",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2025,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 267,
+        "title": "Flood Hazard Mapping of a Campus Academic Building",
+        "authors": "Dexter M. Delgado",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2021,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 268,
+        "title": "Energy Audit of the Bacolod-Talisay Road Corridor",
+        "authors": "Benjie I. Ybiernas, Angelica M. Severino",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2025,
+        "adviser": "Engr. Paulo R. Benedicto, MSCE"
+    },
+    {
+        "id": 269,
+        "title": "Traffic Impact Assessment of Bagasse Ash",
+        "authors": "Rodel I. Espinosa, Ivan O. Puentevella",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 270,
+        "title": "Traffic Impact Assessment of the Talisay City Drainage Network",
+        "authors": "Mylene S. Jalbuena, Ryan Q. Oropesa",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2025,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 271,
+        "title": "Energy Audit of Coconut Coir",
+        "authors": "Charlene W. Quijano",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2022,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 272,
+        "title": "Pavement Condition Survey of the Matab-ang River Watershed",
+        "authors": "Roxanne Q. Agustin",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2019,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 273,
+        "title": "Design of a Rainwater Harvesting System for a Barangay Multipurpose Hall",
+        "authors": "Rodel Q. Gatuslao, Carlo R. Agustin",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2021,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 274,
+        "title": "Flood Hazard Mapping of the Matab-ang River Watershed",
+        "authors": "Katrina P. Delgado",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2018,
+        "adviser": "Engr. Paulo R. Benedicto, MSCE"
+    },
+    {
+        "id": 275,
+        "title": "Photovoltaic System Sizing for a Municipal Slaughterhouse",
+        "authors": "Hazel I. Uy",
+        "college": "College of Engineering",
+        "college_code": "COE",
+        "subject_area": "Engineering",
+        "year": 2022,
+        "adviser": "Engr. Liza M. Golez"
+    },
+    {
+        "id": 276,
+        "title": "Reproductive Biology of Municipal Fisherfolk in Talisay City",
+        "authors": "Charlene L. Ilagan",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2025,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 277,
+        "title": "Reproductive Biology of Oyster Spat",
+        "authors": "Hazel O. Montelibano, Lovely T. Hilado",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 278,
+        "title": "Reproductive Biology of Siganid Juveniles",
+        "authors": "Benjie M. Gatuslao",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2018,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 279,
+        "title": "Growth Performance of Bangus Deboning Enterprises Fed with Alternative Feeds",
+        "authors": "Niño J. Ybiernas, Nicole J. Nava",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2025,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 280,
+        "title": "Acceptability of Value-Added Products from Catfish Fingerlings",
+        "authors": "Edgar T. Gatuslao",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2018,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 281,
+        "title": "Post-Harvest Losses in Vannamei Shrimp",
+        "authors": "Jonalyn Y. Ramos",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Marlon P. Tabernilla, MS"
+    },
+    {
+        "id": 282,
+        "title": "Length-Weight Relationship of Municipal Fisherfolk in Talisay City",
+        "authors": "Benjie K. Quijano, Kim V. Kilayko",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2023,
+        "adviser": "Marlon P. Tabernilla, MS"
+    },
+    {
+        "id": 283,
+        "title": "Seaweed Farming Practices of Dried Fish Processors",
+        "authors": "Dave C. Puentevella",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2021,
+        "adviser": "Marlon P. Tabernilla, MS"
+    },
+    {
+        "id": 284,
+        "title": "Stocking Density Effects on Catfish Fingerlings",
+        "authors": "Niño I. Cuenca",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2019,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 285,
+        "title": "Acceptability of Value-Added Products from Nile Tilapia Fingerlings",
+        "authors": "Kenneth W. Fuentes",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 286,
+        "title": "Water Quality Parameters in Small-Scale Gill Net Fishers Culture",
+        "authors": "Rhea P. Flores",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 287,
+        "title": "Post-Harvest Losses in Oyster Spat",
+        "authors": "Precious E. Ybiernas, Dave W. Ilagan",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2023,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 288,
+        "title": "Reproductive Biology of Vannamei Shrimp",
+        "authors": "Benjie L. Montelibano",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2025,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 289,
+        "title": "Length-Weight Relationship of Bangus Deboning Enterprises",
+        "authors": "Shaira D. Bacolod, Neil P. Ramos",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2024,
+        "adviser": "Marlon P. Tabernilla, MS"
+    },
+    {
+        "id": 290,
+        "title": "Length-Weight Relationship of Catfish Fingerlings",
+        "authors": "Benjie N. Ybiernas, Precious Y. Quijano",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2025,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 291,
+        "title": "Post-Harvest Losses in Nile Tilapia Fingerlings",
+        "authors": "Ivan A. Lacson, Jonalyn Z. Zayco",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2023,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 292,
+        "title": "Length-Weight Relationship of Oyster Spat",
+        "authors": "Dexter B. Ramos, Ryan R. Nava",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2024,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 293,
+        "title": "Post-Harvest Losses in Catfish Fingerlings",
+        "authors": "Lovely Z. Fuentes",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 294,
+        "title": "Growth Performance of Municipal Fisherfolk in Talisay City Fed with Alternative Feeds",
+        "authors": "Niño R. Nava",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2019,
+        "adviser": "Dr. Nerissa B. Lizares"
+    },
+    {
+        "id": 295,
+        "title": "Water Quality Parameters in Oyster Spat Culture",
+        "authors": "Rodel S. Oropesa",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2022,
+        "adviser": "Marlon P. Tabernilla, MS"
+    },
+    {
+        "id": 296,
+        "title": "Stocking Density Effects on Siganid Juveniles",
+        "authors": "Edgar T. Ilagan, Jonalyn O. Alvarez",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2021,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 297,
+        "title": "Stocking Density Effects on Milkfish Fry",
+        "authors": "Camille P. Flores",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2022,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 298,
+        "title": "Growth Performance of Vannamei Shrimp Fed with Alternative Feeds",
+        "authors": "Rhea B. Bacolod",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 299,
+        "title": "Growth Performance of Catfish Fingerlings Fed with Alternative Feeds",
+        "authors": "Neil C. Bacolod",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2024,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    },
+    {
+        "id": 300,
+        "title": "Post-Harvest Losses in Small-Scale Gill Net Fishers",
+        "authors": "Rhea L. Montelibano, Niño P. Kilayko",
+        "college": "College of Fisheries",
+        "college_code": "CF",
+        "subject_area": "Fisheries and Aquaculture",
+        "year": 2020,
+        "adviser": "Dr. Felix Q. Gatuslao"
+    }
+]

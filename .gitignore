@@ -1,0 +1,61 @@
+*.docx
+*.pdf
+~$*
+/docs-output/
+
+# ─── Proof of concept runtime data ─────────────────────────────────────
+
+/poc/uploads/*
+!/poc/uploads/.htaccess
+.claude
+
+# Backup dumps are produced by the application and carry archive contents.
+/poc/backups/*
+!/poc/backups/.gitkeep
+
+# ─── Dependencies and build output ─────────────────────────────────────
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+npm-debug.log
+yarn-error.log
+
+# A SQLite database is created by `php artisan migrate`, never committed.
+*.sqlite
+*.sqlite-journal
+*.sqlite3
+
+# ─── Environment and local configuration ───────────────────────────────
+.env
+.env.backup
+.env.production
+*.local.php
+auth.json
+
+# ─── Editor and OS noise ───────────────────────────────────────────────
+.idea/
+.vscode/
+.fleet/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Laravel framework (merged from the default skeleton) ──────────────
+*.log
+/public/storage
+/storage/pail
+/.phpunit.cache
+.phpunit.result.cache
+.phpactor.json
+/.nova
+/.zed
+Homestead.json
+Homestead.yaml

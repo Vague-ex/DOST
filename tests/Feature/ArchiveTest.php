@@ -1,0 +1,161 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Models\Paper;
+use App\Models\User;
+use Database\Seeders\ChmsuSeeder;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+/**
+ * The Laravel equivalent of the proof of concept's selfcheck.php: the behaviour
+ * that cannot be judged by looking at a page, because a wrong answer still looks
+ * like an answer.
+ */
+class ArchiveTest extends TestCase
+{
+    use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->seed(ChmsuSeeder::class);
+    }
+
+    private function user(string $role): User
+    {
+        return User::where('role', $role)->firstOrFail();
+    }
+
+    /* ── public access (Objective 2) ─────────────────────────────────── */
+
+    public function test_a_guest_can_read_the_archive_without_an_account(): void
+    {
+        $this->get('/')->assertOk()->assertSee('approved holdings');
+        $this->get('/search')->assertOk();
+        $this->get('/sitemap.xml')->assertOk()->assertHeader('content-type', 'application/xml; charset=utf-8');
+    }
+
+    public function test_a_guest_can_read_the_description_of_a_withheld_holding(): void
+    {
+        $withheld = Paper::approved()->where('access_level', 'withheld')->firstOrFail();
+
+        $this->get(route('record', $withheld))
+            ->assertOk()
+            ->assertSee($withheld->title)
+            ->assertSee('To request a copy', false);
+    }
+
+    public function test_every_approved_record_emits_harvestable_metadata(): void
+    {
+        $paper = Paper::approved()->firstOrFail();
+
+        $this->get(route('record', $paper))
+            ->assertSee('DC.title', false)
+            ->assertSee('citation_author', false)
+            /* The description is free; the document is not. Saying otherwise sends
+               a harvester's users into a sign-in wall. */
+            ->assertSee('"isAccessibleForFree": false', false);
+    }
+
+    /* ── tiered release (Objective 2) ────────────────────────────────── */
+
+    public function test_a_full_document_is_released_only_to_the_right_people(): void
+    {
+        $restricted = Paper::approved()->where('access_level', 'restricted')->firstOrFail();
+        $withheld   = Paper::approved()->where('access_level', 'withheld')->firstOrFail();
+
+        $this->get(route('download', $restricted))->assertRedirect(route('login'));
+        $this->get(route('download', $withheld))->assertRedirect(route('login'));
+
+        $this->actingAs($this->user('student'))
+            ->get(route('download', $restricted))->assertOk();
+        $this->actingAs($this->user('student'))
+            ->get(route('download', $withheld))->assertForbidden();
+        $this->actingAs($this->user('adviser'))
+            ->get(route('download', $withheld))->assertForbidden();
+        $this->actingAs($this->user('admin'))
+            ->get(route('download', $withheld))->assertOk();
+    }
+
+    /* ── search filtering (Objective 2) ──────────────────────────────── */
+
+    public function test_filters_narrow_the_result_set_and_combine(): void
+    {
+        $all      = Paper::approved()->count();
+        $byYear   = Paper::approved()->filtered(['year' => 2022])->count();
+        $byBoth   = Paper::approved()->filtered([
+            'year' => 2022, 'college' => 'College of Computer Studies',
+        ])->count();
+
+        $this->assertGreaterThan($byYear, $all, 'a year filter should narrow the set');
+        $this->assertGreaterThan($byBoth, $byYear, 'two filters should narrow it further');
+        $this->assertSame(0, Paper::approved()->filtered(['year' => 1999])->count());
+    }
+
+    /* ── duplicate detection (Objective 2) ───────────────────────────── */
+
+    public function test_duplicate_detection_flags_near_matches_but_not_unrelated_work(): void
+    {
+        $existing = Paper::firstOrFail();
+
+        $hits = Paper::findDuplicates($existing->title);
+        $this->assertNotEmpty($hits);
+        $this->assertSame(100.0, (float) $hits[0]->similarity);
+
+        /* Punctuation and case must not defeat it. */
+        $this->assertNotEmpty(Paper::findDuplicates(strtoupper($existing->title) . '!!'));
+
+        $this->assertEmpty(Paper::findDuplicates('Zygomorphic Lattice Dynamics in Cold Plasma'));
+    }
+
+    /* ── role boundary (Objective 2) ─────────────────────────────────── */
+
+    public function test_pages_admit_only_the_roles_they_declare(): void
+    {
+        foreach (['/dashboard', '/reports', '/backups', '/logs'] as $page) {
+            $this->actingAs($this->user('student'))->get($page)->assertForbidden();
+        }
+
+        foreach (['/backups', '/logs', '/reports'] as $page) {
+            $this->actingAs($this->user('adviser'))->get($page)->assertForbidden();
+        }
+
+        $this->actingAs($this->user('adviser'))->get('/dashboard')->assertOk();
+        $this->actingAs($this->user('admin'))->get('/logs')->assertOk();
+    }
+
+    public function test_signing_in_sends_each_role_somewhere_it_is_allowed(): void
+    {
+        $this->post('/login', ['email' => 'student@chmsu.edu.ph', 'password' => 'password'])
+            ->assertRedirect(route('home'));
+        $this->post('/logout');
+        $this->post('/login', ['email' => 'admin@chmsu.edu.ph', 'password' => 'password'])
+            ->assertRedirect(route('dashboard'));
+        $this->post('/logout');
+
+        /* An adviser's work is the queue; a librarian's is the analytics. The
+           framework's default lands everyone on /dashboard, which answers 403
+           for both, so each role is routed somewhere it may actually open. */
+        $this->post('/login', ['email' => 'adviser@chmsu.edu.ph', 'password' => 'password'])
+            ->assertRedirect(route('adviser.queue'));
+        $this->post('/logout');
+        $this->post('/login', ['email' => 'librarian@chmsu.edu.ph', 'password' => 'password'])
+            ->assertRedirect(route('analytics'));
+    }
+
+    /** Nobody signed in is bounced to a page their role cannot open. */
+    public function test_a_signed_in_user_visiting_the_login_page_lands_somewhere_allowed(): void
+    {
+        foreach (['student', 'adviser', 'librarian', 'admin'] as $role) {
+            $this->actingAs($this->user($role))
+                ->get('/login')
+                ->assertRedirect(route($this->user($role)->homeRoute()));
+
+            $this->actingAs($this->user($role))
+                ->get(route($this->user($role)->homeRoute()))
+                ->assertOk();
+        }
+    }
+}

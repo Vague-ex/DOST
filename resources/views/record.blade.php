@@ -1,0 +1,87 @@
+@extends('layouts.app')
+
+@push('head')
+<link rel="canonical" href="{{ $url }}">
+@foreach ($dc as $name => $content)
+<meta name="{{ $name }}" content="{{ \Str::limit($content, 500, '') }}">
+@endforeach
+<meta name="citation_title" content="{{ $paper->title }}">
+<meta name="citation_author" content="{{ $paper->authors }}">
+<meta name="citation_publication_date" content="{{ $paper->year_published }}">
+<script type="application/ld+json">{!! $jsonLd !!}</script>
+@endpush
+
+@section('content')
+<div class="card">
+  <div class="body">
+    <span class="tag tag-{{ $paper->access_level }}">{{ $paper->access_level }} record</span>
+    <span class="tag">{{ $paper->subject_area }}</span>
+    <h1 style="font-size:22px;margin:11px 0 6px">{{ $paper->title }}</h1>
+    <p class="small" style="margin:0">
+      <strong>Authors:</strong> {{ $paper->authors }}{{ $paper->co_authors ? ', ' . $paper->co_authors : '' }}<br>
+      <strong>Adviser:</strong> {{ $paper->adviser }}<br>
+      <strong>Origin:</strong> {{ $paper->college }}, {{ $paper->campus }} Campus<br>
+      <strong>Year published:</strong> {{ $paper->year_published }}
+      @if ($paper->agency) &middot; <strong>Agency:</strong> {{ $paper->agency }} @endif<br>
+      <strong>Keywords:</strong> {{ $paper->keywords }}
+    </p>
+    <h3 style="font-size:14px;margin:18px 0 4px">Abstract</h3>
+    <p style="margin:0">{!! nl2br(e($paper->abstract)) !!}</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Full Document</h2>
+  <div class="body">
+    @if ($paper->isWithheld())
+      <div class="flash warn" style="margin:0 0 12px">
+        The full document is withheld at the author&rsquo;s or adviser&rsquo;s instruction.
+        The description above remains publicly available.
+      </div>
+      <p class="small" style="margin:0">
+        <strong>To request a copy</strong>, write to the adviser, <strong>{{ $paper->adviser }}</strong>,
+        through the {{ $paper->college }}, Carlos Hilado Memorial State University &ndash; {{ $paper->campus }} Campus.
+        A withheld document is released by the author or adviser directly, not through this archive.
+      </p>
+      @auth
+        @if (auth()->user()->isAdmin())
+          <p class="small muted" style="margin:12px 0 0">
+            As custodian of the archive you may release it. The release is written to the system log.</p>
+          <a class="btn" href="{{ route('download', $paper) }}">Release full document (PDF)</a>
+        @endif
+      @endauth
+    @elseguest
+      <div class="flash warn" style="margin:0 0 12px">
+        The description above is public and indexable. The full document is released
+        to authenticated institutional users only.
+      </div>
+      <a class="btn" href="{{ route('login') }}">Sign in to download</a>
+    @else
+      <p class="small muted" style="margin-top:0">Released to {{ auth()->user()->name }} as an
+        authenticated institutional user. The release is written to the system log.</p>
+      <a class="btn" href="{{ route('download', $paper) }}">Download full document (PDF)</a>
+    @endif
+    <p class="small muted" style="margin-bottom:0">
+      {{ $paper->views }} views &middot; {{ $paper->downloads }} downloads &middot;
+      deposited {{ $paper->created_at->format('d M Y') }}
+    </p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Search Engine Tags</h2>
+  <div class="body">
+    <p class="small muted" style="margin-top:0">
+      These tags sit in the hidden part of the page on every approved record. They are how a
+      search engine reads what this study is, without a person having to open it.
+      Shown here only for the demonstration.
+    </p>
+    <table>
+      @foreach ($dc as $name => $content)
+        <tr><td style="width:170px"><code>{{ $name }}</code></td>
+            <td class="small">{{ \Str::limit($content, 150) }}</td></tr>
+      @endforeach
+    </table>
+  </div>
+</div>
+@endsection
