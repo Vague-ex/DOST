@@ -22,11 +22,15 @@
       <strong>Adviser:</strong> {{ $paper->adviser }}<br>
       <strong>Origin:</strong> {{ $paper->college }}, {{ $paper->campus }} Campus<br>
       <strong>Year published:</strong> {{ $paper->year_published }}
-      @if ($paper->agency) &middot; <strong>Agency:</strong> {{ $paper->agency }} @endif<br>
-      <strong>Keywords:</strong> {{ $paper->keywords }}
+      @if ($paper->agency) &middot; <strong>Agency:</strong> {{ $paper->agency }} @endif
+      @if ($paper->keywords)<br><strong>Keywords:</strong> {{ $paper->keywords }}@endif
     </p>
-    <h3 style="font-size:14px;margin:18px 0 4px">Abstract</h3>
-    <p style="margin:0">{!! nl2br(e($paper->abstract)) !!}</p>
+    {{-- A holding catalogued from the shelf list has no abstract: the heading
+         is dropped rather than left standing over nothing. --}}
+    @if ($paper->abstract)
+      <h3 style="font-size:14px;margin:18px 0 4px">Abstract</h3>
+      <p style="margin:0">{!! nl2br(e($paper->abstract)) !!}</p>
+    @endif
   </div>
 </div>
 
@@ -68,20 +72,52 @@
   </div>
 </div>
 
+@unless ($paper->isWithheld())
 <div class="card">
-  <h2>Search Engine Tags</h2>
+  <h2>Preview</h2>
   <div class="body">
     <p class="small muted" style="margin-top:0">
-      These tags sit in the hidden part of the page on every approved record. They are how a
+      Title page and Chapter 1, readable without an account. The remaining chapters
+      are in the full document above.
+    </p>
+    {{-- The viewer is a few hundred kilobytes of browser PDF machinery, so it
+         loads when the reader asks for it, not on every record page. --}}
+    <details class="reveal">
+      <summary class="btn">
+        <span class="when-closed">Preview the first five pages</span>
+        <span class="when-open">Hide the preview</span>
+      </summary>
+      <iframe src="{{ route('preview', $paper) }}#view=FitH" loading="lazy"
+              title="First five pages of {{ $paper->title }}"
+              style="width:100%;height:560px;border:1px solid var(--line);border-radius:var(--radius-sm)"></iframe>
+      <p class="small muted" style="margin-bottom:0">
+        <a href="{{ route('preview', $paper) }}" target="_blank" rel="noopener">Open the preview in a new tab</a>
+        if it does not display here.
+      </p>
+    </details>
+  </div>
+</div>
+@endunless
+
+{{-- The Dublin Core tags are written into the head of every approved record
+     whether or not this is open: the toggle only shows a reader what a
+     crawler already reads. --}}
+<details class="reveal" style="margin-bottom:18px">
+  <summary class="small" style="color:var(--green-ink);font-weight:600">
+    <span class="when-closed">Show the search engine tags</span>
+    <span class="when-open">Hide the search engine tags</span>
+  </summary>
+  <div class="panel">
+    <p class="small muted" style="margin-top:0">
+      These sit in the hidden part of the page on every approved record. They are how a
       search engine reads what this study is, without a person having to open it.
-      Shown here only for the demonstration.
     </p>
     <table>
       @foreach ($dc as $name => $content)
-        <tr><td style="width:170px"><code>{{ $name }}</code></td>
+        <tr><td style="width:170px;padding-left:0"><code>{{ $name }}</code></td>
             <td class="small">{{ \Str::limit($content, 150) }}</td></tr>
       @endforeach
     </table>
   </div>
-</div>
+</details>
 @endsection

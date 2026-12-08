@@ -7,6 +7,7 @@ use App\Models\Paper;
 use App\Models\Proposal;
 use App\Models\SearchTerm;
 use App\Models\User;
+use App\Support\PlaceholderPdf;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -237,9 +238,9 @@ class ChmsuSeeder extends Seeder
     }
 
     /**
-     * A valid one-page PDF, written by hand rather than committed, so the
-     * download path has something to release. The repository holds archive
-     * content, not source.
+     * A valid one-page PDF, written rather than committed, so the download
+     * path has something to release. The repository holds archive content,
+     * not source.
      */
     private function writePlaceholderDocument(): void
     {
@@ -252,30 +253,10 @@ class ChmsuSeeder extends Seeder
             return;
         }
 
-        $body = 'BT /F1 13 Tf 56 740 Td (CHMSU Institutional Research Repository - placeholder document) Tj ET';
-        $objects = [
-            '<< /Type /Catalog /Pages 2 0 R >>',
-            '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
-            '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R '
-                . '/Resources << /Font << /F1 5 0 R >> >> >>',
-            '<< /Length ' . strlen($body) . " >>\nstream\n" . $body . "\nendstream",
-            '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>',
-        ];
-
-        $pdf = "%PDF-1.4\n";
-        $offsets = [];
-        foreach ($objects as $i => $object) {
-            $offsets[] = strlen($pdf);
-            $pdf .= ($i + 1) . " 0 obj\n" . $object . "\nendobj\n";
-        }
-        $start = strlen($pdf);
-        $pdf .= "xref\n0 " . (count($objects) + 1) . "\n0000000000 65535 f \n";
-        foreach ($offsets as $offset) {
-            $pdf .= sprintf("%010d 00000 n \n", $offset);
-        }
-        $pdf .= "trailer\n<< /Size " . (count($objects) + 1) . " /Root 1 0 R >>\nstartxref\n"
-              . $start . "\n%%EOF";
-
-        file_put_contents($path, $pdf);
+        file_put_contents($path, PlaceholderPdf::build([[
+            '*CHMSU Institutional Research Repository',
+            '',
+            'Placeholder document. A deposited holding carries the full manuscript here.',
+        ]]));
     }
 }

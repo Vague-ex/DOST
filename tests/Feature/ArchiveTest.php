@@ -145,6 +145,38 @@ class ArchiveTest extends TestCase
             ->assertRedirect(route('analytics'));
     }
 
+    /**
+     * The preview is the public half of the tiered access: five pages to anyone,
+     * nothing at all where the author withheld the document. It is also the one
+     * PDF this app writes itself, so the structure is asserted, not eyeballed.
+     */
+    public function test_the_first_five_pages_are_public_unless_the_document_is_withheld(): void
+    {
+        $open = Paper::approved()->where('access_level', 'restricted')->firstOrFail();
+
+        $response = $this->get(route('preview', $open))
+            ->assertOk()
+            ->assertHeader('Content-Type', 'application/pdf');
+        $pdf = $response->getContent();
+
+        $this->assertStringStartsWith('%PDF-', $pdf);
+        $this->assertStringEndsWith('%%EOF', $pdf);
+        $this->assertSame(5, substr_count($pdf, '/Type /Page '), 'the preview is five pages');
+        $this->assertStringContainsString('/Count 5', $pdf);
+        /* The xref offsets are written by hand: each must land on its object. */
+        foreach (explode("
+", $pdf) as $line) {
+            if (preg_match('/^(\d{10}) 00000 n $/', $line, $m) && (int) $m[1] > 0) {
+                $this->assertMatchesRegularExpression('/^\d+ 0 obj$/', strtok(substr($pdf, (int) $m[1]), "
+"));
+            }
+        }
+
+        $withheld = Paper::approved()->where('access_level', 'withheld')->firstOrFail();
+        $this->get(route('preview', $withheld))->assertNotFound();
+        $this->get(route('record', $withheld))->assertOk()->assertDontSee('First Five Pages');
+    }
+
     /** Nobody signed in is bounced to a page their role cannot open. */
     public function test_a_signed_in_user_visiting_the_login_page_lands_somewhere_allowed(): void
     {

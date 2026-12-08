@@ -20,8 +20,7 @@
     {{ $releasable }} with the full document available on sign-in &middot;
     {{ $colleges }} colleges &middot;
     {{ $screened }} topics screened before the work began &middot;
-    <a href="{{ route('search') }}">browse with filters</a> &middot;
-    <a href="{{ route('sitemap') }}">sitemap</a>
+    <a href="{{ route('search') }}">browse with filters</a>
   </p>
 </div>
 

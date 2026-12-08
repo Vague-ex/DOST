@@ -98,8 +98,7 @@
 
 <footer>
   <span>&copy; {{ date('Y') }} Carlos Hilado Memorial State University &ndash; Talisay Campus.</span>
-  <span>Institutional Research Repository &middot;
-    <a href="{{ route('sitemap') }}">metadata sitemap</a></span>
+  <span>Institutional Research Repository &middot; descriptions open, documents tiered</span>
 </footer>
 </body>
 </html>

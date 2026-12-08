@@ -277,3 +277,10 @@ tbody tr:hover { background: var(--line-soft); }
 
 /* A strip that fills a card needs no border of its own. */
 .card .stats { border: 0; border-radius: 0; }
+
+/* A disclosure that opens in place. No script: the summary carries .btn or a
+   plain label, and the two spans swap over when it opens. */
+details.reveal > summary { cursor: pointer; list-style: none; display: inline-block; }
+details.reveal > summary::-webkit-details-marker { display: none; }
+details.reveal[open] .when-closed, details.reveal:not([open]) .when-open { display: none; }
+details.reveal > :not(summary) { margin-top: 14px; }

@@ -22,6 +22,7 @@ Route::get('/record/{paper}', [ArchiveController::class, 'record'])->name('recor
 Route::get('/sitemap.xml', [ArchiveController::class, 'sitemap'])->name('sitemap');
 
 /* The document itself checks the access level and the signed-in role. */
+Route::get('/record/{paper}/preview', [ArchiveController::class, 'preview'])->name('preview');
 Route::get('/record/{paper}/download', [ArchiveController::class, 'download'])->name('download');
 
 /*

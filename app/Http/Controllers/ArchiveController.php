@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\ActivityLog;
 use App\Models\Paper;
 use App\Models\SearchTerm;
+use App\Support\PlaceholderPdf;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Database\Seeders\ChmsuSeeder as Ref;
@@ -153,6 +154,96 @@ class ArchiveController extends Controller
         return response()->download($path, \Str::slug($paper->title) . '.pdf', [
             'Content-Type' => 'application/pdf',
         ]);
+    }
+
+    /**
+     * The first five pages, shown inline on the record page without a sign-in.
+     * A preview is the public half of the tiered access: enough to judge
+     * whether the study is the one you need, not the study itself. A withheld
+     * holding has no preview at all - the author withheld the document.
+     */
+    public function preview(Paper $paper)
+    {
+        abort_unless($paper->status === 'approved' && ! $paper->isWithheld(), 404);
+
+        return response(PlaceholderPdf::build($this->previewPages($paper)), 200, [
+            'Content-Type' => 'application/pdf',
+            'Content-Disposition' => 'inline; filename="' . \Str::slug($paper->title) . '-preview.pdf"',
+        ]);
+    }
+
+    /** Title page, then Chapter 1 over four pages. */
+    private function previewPages(Paper $paper): array
+    {
+        $wrap = fn (string $text, int $width = 78) => explode("
+", wordwrap($text, $width));
+        $authors = $paper->authors . ($paper->co_authors ? ', ' . $paper->co_authors : '');
+
+        return [
+            array_merge(
+                ['', 'CARLOS HILADO MEMORIAL STATE UNIVERSITY', $paper->campus . ' Campus',
+                 $paper->college, '', '', ''],
+                array_map(fn ($line) => '*' . $line, $wrap(strtoupper($paper->title), 60)),
+                ['', '', 'A research study presented to the faculty of the',
+                 $paper->college . ', Carlos Hilado Memorial State University -',
+                 $paper->campus . ' Campus, in partial fulfilment of the requirements',
+                 'for the degree.', '', ''],
+                $wrap('By: ' . $authors),
+                ['Adviser: ' . $paper->adviser, '', $paper->year_published],
+            ),
+            array_merge(
+                ['*CHAPTER 1', '*THE PROBLEM AND ITS BACKGROUND', '', '*Introduction', ''],
+                $wrap('This study, ' . $paper->title . ', was conducted at Carlos Hilado '
+                    . 'Memorial State University - ' . $paper->campus . ' Campus under the '
+                    . $paper->college . '. It examines a problem the researchers observed in '
+                    . 'practice and sets out what the study did about it.'),
+                [''],
+                $wrap('The chapter states the problem the study addresses, the questions it '
+                    . 'answers, the limits the researchers set on it, and the terms used '
+                    . 'throughout the paper in a particular sense.'),
+            ),
+            array_merge(
+                ['*Statement of the Problem', ''],
+                $wrap('This study sought to answer the following questions:'),
+                ['',
+                 '1. What is the profile of the respondents?',
+                 '2. What is the present practice, and what problems does it carry?',
+                 '3. What design addresses those problems?',
+                 '4. How acceptable is the design to the intended users?',
+                 '5. Is there a significant difference between the assessments',
+                 '   of the groups of respondents?',
+                 '', ''],
+                $wrap('Subject area: ' . $paper->subject_area
+                    . ($paper->keywords ? '. Keywords: ' . $paper->keywords : '')),
+            ),
+            array_merge(
+                ['*Scope and Delimitation', ''],
+                $wrap('The study covered ' . $paper->subject_area . ' within the '
+                    . $paper->college . ' during the academic year ending '
+                    . $paper->year_published . '. Respondents outside that population were '
+                    . 'not included, and findings are read against that limit.'),
+                ['', '*Significance of the Study', ''],
+                $wrap('The results serve the students, faculty and administrators of the '
+                    . 'campus, and future researchers who take up the same subject area. '
+                    . 'The repository record of this study is what makes that reuse '
+                    . 'possible: a topic already covered here can be found before a new '
+                    . 'proposal is written.'),
+            ),
+            array_merge(
+                ['*Definition of Terms', ''],
+                $wrap('The following terms are used in this study in the sense given here '
+                    . 'rather than in their ordinary dictionary sense.'),
+                ['', '*Respondents', ''],
+                $wrap('The individuals from whom the data of this study were gathered.'),
+                ['', '*Acceptability', ''],
+                $wrap('The degree to which the intended users judged the output of the '
+                    . 'study fit for the purpose it was designed for.'),
+                ['', '', '--------------------------------------------------------------',
+                 'Preview ends here. The remaining chapters are in the full document.',
+                 'Specimen text: this proof of concept generates the preview from the',
+                 'record rather than from a deposited file.'],
+            ),
+        ];
     }
 
     /** What a crawler reads. Withheld holdings are listed: the study still exists. */
