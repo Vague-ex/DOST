@@ -7,7 +7,7 @@
   refused unless that fingerprint still matches.
 </p>
 
-<div class="grid cols-3" style="margin-bottom:18px">
+<div class="stats cols-3" style="margin-bottom:18px">
   <div class="stat"><div class="label">Backups held</div><div class="value">{{ $backups->count() }}</div></div>
   <div class="stat"><div class="label">Verified</div><div class="value">{{ $verified }}</div>
     <div class="small muted">Outcome 2 target: 100% monthly</div></div>

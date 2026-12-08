@@ -4,27 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ $title ?? 'Research Repository' }} &middot; CHMSU Talisay</title>
+<link rel="icon" type="image/png" sizes="32x32" href="{{ asset('img/favicon-32.png') }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ asset('img/favicon-16.png') }}">
+<link rel="apple-touch-icon" href="{{ asset('img/chmsu-seal-180.png') }}">
 <link rel="stylesheet" href="{{ asset('css/style.css') }}?v={{ filemtime(public_path('css/style.css')) }}">
 @stack('head')
 </head>
 <body>
 @php($u = auth()->user())
 
-{{-- The utility strip the public site carries above its masthead. --}}
-<div class="topbar">
-  <span class="where">Carlos Hilado Memorial State University &middot; Talisay Campus</span>
-  <a href="{{ route('search') }}">Browse Holdings</a>
-  <a href="{{ route('sitemap') }}">Open Metadata</a>
-  @guest
-    <a href="{{ route('login') }}">Sign in</a>
-  @endguest
-</div>
-
 <header class="masthead">
-  <a href="{{ route('home') }}" class="seal" aria-hidden="true">CHMSU</a>
+  <a href="{{ route('home') }}"><img class="seal" src="{{ asset('img/chmsu-seal.png') }}"
+       alt="Seal of Carlos Hilado Memorial State University" width="52" height="52"></a>
   <a href="{{ route('home') }}" class="wordmark" style="text-decoration:none">
-    <span class="name">Carlos Hilado Memorial State University</span>
-    <span class="tagline">Empowering GREAT leaders for a just and sustainable world</span>
+    <span class="name">Carlos Hilado</span>
+    <span class="sub">Memorial State University</span>
     <span class="system">Institutional Research Repository &middot; Talisay Campus</span>
   </a>
   <form action="{{ route('search') }}" method="get" role="search">
@@ -33,8 +27,6 @@
     <button class="btn">Search</button>
   </form>
 </header>
-
-<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
 @php($at = fn (string $name) => request()->routeIs($name) ? ' on' : '')
 <nav class="nav">
@@ -106,7 +98,8 @@
 
 <footer>
   <span>&copy; {{ date('Y') }} Carlos Hilado Memorial State University &ndash; Talisay Campus.</span>
-  <span>Institutional Research Repository &middot; descriptions open, documents tiered</span>
+  <span>Institutional Research Repository &middot;
+    <a href="{{ route('sitemap') }}">metadata sitemap</a></span>
 </footer>
 </body>
 </html>

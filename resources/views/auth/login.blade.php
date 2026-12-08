@@ -1,9 +1,14 @@
 @extends('layouts.app')
 @section('content')
-<div style="max-width:380px;margin:40px auto">
+{{-- Set as the Student Information System sets its own sign-in: the seal and
+     wordmark above a single centred card, headline inside rather than in a bar. --}}
+<div class="auth">
   <div class="card">
-    <h2>Sign in</h2>
-    <div class="body">
+    <div class="body" style="padding:28px">
+      <h1 style="text-align:center;font-size:25px;margin:0 0 3px">Welcome back</h1>
+      <p class="small muted" style="text-align:center;margin:0 0 20px">
+        Institutional Research Repository &middot; Talisay Campus
+      </p>
       <form method="post" action="{{ route('login') }}">@csrf
         <div class="field"><label>Email</label>
           <input type="email" name="email" value="{{ old('email') }}" required autofocus></div>
@@ -14,7 +19,7 @@
         </label>
         <button class="btn" style="width:100%">Login</button>
       </form>
-      <p class="small muted" style="margin-bottom:0">
+      <p class="small muted" style="margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)">
         Demonstration accounts, password <code>password</code>:<br>
         <strong>student@chmsu.edu.ph</strong> &mdash; propose and screen a topic, deposit<br>
         <strong>adviser@chmsu.edu.ph</strong> &mdash; adviser, decides on proposals<br>

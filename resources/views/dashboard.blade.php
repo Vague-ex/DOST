@@ -27,7 +27,7 @@
   </div>
 </div>
 
-<div class="grid cols-5" style="margin-bottom:18px">
+<div class="stats cols-5" style="margin-bottom:18px">
   @foreach ([['Papers', $papers], ['Users', $users], ['Downloads', $downloads], ['Views', $views], ['Likes', $likes]] as [$label, $value])
     <div class="stat"><div class="label">{{ $label }}</div><div class="value">{{ $value }}</div></div>
   @endforeach
@@ -35,7 +35,7 @@
 
 <div class="card">
   <h2>v2 Enhancement Indicators</h2>
-  <div class="body grid cols-3">
+  <div class="stats cols-3">
     <div class="stat">
       <div class="label">Publicly discoverable records</div>
       <div class="value">{{ $approved }}</div>

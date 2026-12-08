@@ -7,7 +7,7 @@
 
 {{-- Screening activity first: the holdings counts below describe what the
      university has produced, these describe what the repository has prevented. --}}
-<div class="grid cols-4" style="margin-bottom:18px">
+<div class="stats cols-4" style="margin-bottom:18px">
   <div class="stat">
     <div class="label">Topics screened</div>
     <div class="value">{{ $screening['screened'] }}</div>

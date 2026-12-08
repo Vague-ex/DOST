@@ -2,44 +2,31 @@
 @section('content')
 
 <div class="hero">
-  <h1>Completed research, findable before it is repeated</h1>
+  <img class="seal" src="{{ asset('img/chmsu-seal.png') }}"
+       alt="Seal of Carlos Hilado Memorial State University" width="64" height="64">
+  <h1>Institutional Research Repository</h1>
   <p>
-    Undergraduate and graduate studies of Carlos Hilado Memorial State University,
-    Talisay Campus. Every description is public. Proposed topics are screened against
-    the holdings before the work begins.
+    Completed undergraduate and graduate studies of Carlos Hilado Memorial State
+    University, Talisay Campus. Every description is public, and proposed topics are
+    screened against the holdings before the work begins.
   </p>
   <form action="{{ route('search') }}" method="get">
     <input type="text" name="q" placeholder="Search titles, authors, abstracts or keywords"
            aria-label="Search the holdings">
     <button class="btn">Search</button>
   </form>
-</div>
-
-<div class="grid cols-4" style="margin-bottom:22px">
-  <div class="stat">
-    <div class="label">Holdings</div>
-    <div class="value">{{ $total }}</div>
-    <div class="small muted">approved holdings, all publicly described</div>
-  </div>
-  <div class="stat">
-    <div class="label">Full documents</div>
-    <div class="value">{{ $releasable }}</div>
-    <div class="small muted">released on institutional sign-in</div>
-  </div>
-  <div class="stat">
-    <div class="label">Colleges</div>
-    <div class="value">{{ $colleges }}</div>
-    <div class="small muted">across the Talisay campus</div>
-  </div>
-  <div class="stat">
-    <div class="label">Topics screened</div>
-    <div class="value">{{ $screened }}</div>
-    <div class="small muted">checked before the research started</div>
-  </div>
+  <p class="facts">
+    {{ $total }} approved holdings, all publicly described &middot;
+    {{ $releasable }} with the full document available on sign-in &middot;
+    {{ $colleges }} colleges &middot;
+    {{ $screened }} topics screened before the work began &middot;
+    <a href="{{ route('search') }}">browse with filters</a> &middot;
+    <a href="{{ route('sitemap') }}">sitemap</a>
+  </p>
 </div>
 
 {{-- The front door for the feature that distinguishes this from an archive. --}}
-<div class="card" style="border-left:3px solid var(--gold)">
+<div class="card">
   <h2>Before You Start Writing</h2>
   <div class="body" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
     <p style="margin:0;flex:1;min-width:280px">

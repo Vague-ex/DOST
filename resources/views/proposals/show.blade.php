@@ -87,9 +87,12 @@
           <td>{{ $match->record->year_published }}</td>
           <td class="small">{{ $match->record->adviser }}</td>
           <td>
+            {{-- The fill is a class, not a branch inside the style attribute:
+                 a conditional there loses its separating semicolon and voids
+                 the whole declaration, width included. --}}
             <span class="bar" style="width:92px;display:inline-block;vertical-align:middle">
-              <span style="width:{{ min(100, $match->score * 100) }}%
-                           @if ($match->flagged) background:var(--gold) @endif"></span>
+              <span @class(['flag' => $match->flagged])
+                    style="width:{{ round(min(100, $match->score * 100), 1) }}%"></span>
             </span>
             <strong style="margin-left:7px">{{ $match->percent() }}</strong>
             @if ($match->flagged)<span class="tag tag-pending" style="margin-left:5px">flagged</span>@endif

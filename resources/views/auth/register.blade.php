@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('content')
-<div style="max-width:430px;margin:30px auto">
+<div class="auth">
   <div class="card">
     <h2>Create an account</h2>
     <div class="body">
