@@ -69,12 +69,47 @@ class StaffController extends Controller
         ]);
     }
 
-    public function approve(Paper $paper)
+    /**
+     * The verdict on a deposited paper. Approving publishes it; returning sends
+     * it back for the student to correct and deposit again; rejecting closes it.
+     * The last two carry a written reason, because a submission that comes back
+     * without one tells the student nothing about what to do next.
+     */
+    public function decide(Request $request, Paper $paper)
     {
-        $paper->update(['status' => 'approved']);
-        ActivityLog::record('approved a research paper');
+        $data = $request->validate([
+            'decision' => ['required', 'in:approved,returned,rejected'],
+            'note'     => ['nullable', 'string', 'max:500'],
+        ]);
 
-        return back()->with('success', 'Holding approved and published to the archive.');
+        abort_unless($paper->status === 'pending', 403, 'This submission has already been decided.');
+
+        if ($data['decision'] !== 'approved' && blank($data['note'] ?? null)) {
+            return back()->withErrors([
+                'note' => 'Say why the paper is being ' . $data['decision']
+                        . ', so the student knows what to do next.',
+            ]);
+        }
+
+        $paper->update([
+            'status'        => $data['decision'],
+            'decision_note' => $data['note'] ?: null,
+            'decided_at'    => now(),
+        ]);
+
+        ActivityLog::record($data['decision'] . ' the deposited paper "'
+            . \Str::limit($paper->title, 60) . '"');
+
+        return back()->with(
+            $data['decision'] === 'approved' ? 'success' : 'warn',
+            match ($data['decision']) {
+                'approved' => 'Holding approved and published to the archive.',
+                'returned' => 'Returned to the depositor. They can correct it and deposit again '
+                            . 'against the same approved proposal.',
+                'rejected' => 'Rejected. The submission stays on record with the reason, and is '
+                            . 'not published to the archive.',
+            },
+        );
     }
 
     public function destroy(Paper $paper)
@@ -93,7 +128,8 @@ class StaffController extends Controller
     {
         $dimensions = [
             'college'        => 'College',
-            'campus'         => 'Campus of origin',
+            /* No campus dimension: the repository serves Talisay alone, so a
+               breakdown by campus is one row saying 'Talisay, 100%'. */
             'subject_area'   => 'Subject area',
             'year_published' => 'Year published',
             'access_level'   => 'Access level',

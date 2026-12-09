@@ -67,7 +67,7 @@ Route::middleware('auth')->group(function () {
 });
 
 /* The decision and the queue belong to whoever supervises the topic. */
-Route::middleware(['auth', EnsureRole::class . ':admin,librarian,adviser,faculty'])->group(function () {
+Route::middleware(['auth', EnsureRole::class . ':admin,librarian,adviser'])->group(function () {
     Route::post('/proposals/{proposal}/decision', [ProposalController::class, 'decision'])->name('proposals.decision');
     Route::get('/adviser/queue', [ProposalController::class, 'queue'])->name('adviser.queue');
 });
@@ -77,9 +77,9 @@ Route::middleware(['auth', EnsureRole::class . ':admin,librarian,adviser,faculty
 | Research teachers and administrators
 |--------------------------------------------------------------------------
 */
-Route::middleware(['auth', EnsureRole::class . ':admin,librarian,adviser,faculty'])->group(function () {
+Route::middleware(['auth', EnsureRole::class . ':admin,librarian,adviser'])->group(function () {
     Route::get('/dashboard', [StaffController::class, 'dashboard'])->name('dashboard');
-    Route::post('/publications/{paper}/approve', [StaffController::class, 'approve'])->name('papers.approve');
+    Route::post('/publications/{paper}/decide', [StaffController::class, 'decide'])->name('papers.decide');
 });
 
 /*

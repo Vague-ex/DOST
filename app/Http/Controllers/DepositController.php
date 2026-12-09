@@ -66,24 +66,37 @@ class DepositController extends Controller
             ]);
         }
 
-        $path = 'sample.pdf';
+        /* A returned submission is corrected and sent again, not duplicated:
+           the same holding goes back to pending with whatever was fixed, and
+           the reviewer's note comes off it. */
+        $returned = $proposal?->paper()->where('status', 'returned')->first();
+
+        $path = $returned->file_path ?? 'sample.pdf';
         if ($request->hasFile('document')) {
             /* The stored name is ours and always ends .pdf; nothing the browser
                sent decides where the file lands or what it is called. */
             $path = basename($request->file('document')->store('', 'deposits'));
         }
 
-        $paper = Paper::create([
+        $attributes = [
             /* proposal_id is dropped here and set below from the looked-up
                proposal, so the raw input cannot attach a holding to someone
                else's approved topic by mass assignment. */
             ...collect($data)->except(['kw1', 'kw2', 'kw3', 'consent', 'document', 'proposal_id'])->all(),
-            'keywords'     => implode(', ', array_filter([$data['kw1'] ?? '', $data['kw2'] ?? '', $data['kw3'] ?? ''])),
-            'file_path'    => $path,
-            'status'       => $request->user()->isAdmin() ? 'approved' : 'pending',
-            'submitted_by' => $request->user()->id,
-            'proposal_id'  => $proposal?->id,
-        ]);
+            'keywords'      => implode(', ', array_filter([$data['kw1'] ?? '', $data['kw2'] ?? '', $data['kw3'] ?? ''])),
+            'file_path'     => $path,
+            'status'        => $request->user()->isAdmin() ? 'approved' : 'pending',
+            'proposal_id'   => $proposal?->id,
+            'decision_note' => null,
+            'decided_at'    => null,
+        ];
+
+        if ($returned) {
+            $returned->update($attributes);
+            $paper = $returned;
+        } else {
+            $paper = Paper::create($attributes + ['submitted_by' => $request->user()->id]);
+        }
 
         ActivityLog::record('added new research paper "' . Str::limit($paper->title, 60) . '"');
 
@@ -140,9 +153,12 @@ class DepositController extends Controller
             'colleges'  => Ref::COLLEGES,
             'subjects'  => Ref::SUBJECT_AREAS,
             'cats'      => Ref::CATEGORIES,
-            /* Only approved proposals with nothing deposited against them yet. */
+            /* Approved proposals with nothing deposited against them yet, plus
+               the ones whose deposit was returned to be corrected. */
             'proposals' => auth()->user()->proposals()
-                ->where('status', 'approved')->whereDoesntHave('paper')
+                ->where('status', 'approved')
+                ->where(fn ($q) => $q->whereDoesntHave('paper')
+                    ->orWhereHas('paper', fn ($p) => $p->where('status', 'returned')))
                 ->orderBy('title')->get(),
         ];
     }

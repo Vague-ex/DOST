@@ -197,7 +197,7 @@ class ProposalController extends Controller
         $college = auth()->user()->college;
 
         return \App\Models\User::query()
-            ->whereIn('role', ['adviser', 'faculty'])
+            ->where('role', 'adviser')
             ->orderByRaw('CASE WHEN college = ? THEN 0 ELSE 1 END', [$college])
             ->orderBy('name')
             ->get(['id', 'name', 'college']);

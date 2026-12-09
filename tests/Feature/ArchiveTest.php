@@ -264,6 +264,89 @@ class ArchiveTest extends TestCase
         $this->get(route('preview', $paper))->assertNotFound();
     }
 
+    /**
+     * The three verdicts on a deposit. Approving was the only one the queue
+     * had, so a reviewer who would not pass a paper could only leave it
+     * pending or have an administrator delete it.
+     */
+    public function test_a_reviewer_can_return_or_reject_a_deposit_and_a_returned_one_comes_back(): void
+    {
+        $student = $this->user('student');
+        $adviser = $this->user('adviser');
+        $proposal = \App\Models\Proposal::create([
+            'student_id' => $student->id,
+            'title'      => 'Water Consumption Monitoring for a Campus Dormitory',
+            'abstract'   => 'Readings of dormitory water use over one semester.',
+            'adviser_id' => $adviser->id,
+            'college'    => 'College of Computer Studies',
+            'status'     => 'approved',
+        ]);
+
+        $deposit = fn (array $extra = []) => $this->post('/deposit', array_merge([
+            'proposal_id'    => $proposal->id,
+            'title'          => $proposal->title,
+            'authors'        => $student->name,
+            'adviser'        => $adviser->name,
+            'abstract'       => $proposal->abstract,
+            'kw1'            => 'water',
+            'consent'        => 'on',
+            'year_published' => 2026,
+            'campus'         => 'Talisay',
+            'college'        => 'College of Computer Studies',
+            'subject_area'   => 'Information Systems',
+            'category'       => 'Technological',
+            'access_level'   => 'restricted',
+        ], $extra));
+
+        $this->actingAs($student);
+        $deposit()->assertRedirect();
+        $paper = Paper::where('title', $proposal->title)->firstOrFail();
+
+        /* A verdict other than approval has to say why. */
+        $this->actingAs($adviser)
+            ->post(route('papers.decide', $paper), ['decision' => 'returned', 'note' => ''])
+            ->assertSessionHasErrors('note');
+        $this->assertSame('pending', $paper->fresh()->status);
+
+        $this->actingAs($adviser)->post(route('papers.decide', $paper), [
+            'decision' => 'returned',
+            'note'     => 'Chapter 3 is missing the sampling procedure.',
+        ])->assertRedirect();
+
+        $paper->refresh();
+        $this->assertSame('returned', $paper->status);
+        $this->assertNotNull($paper->decided_at);
+        $this->assertStringContainsString('sampling procedure', $paper->decision_note);
+        $this->assertSame(0, Paper::approved()->where('id', $paper->id)->count());
+
+        /* The depositor reads the reason and the topic is open to deposit again. */
+        $this->actingAs($student)->get(route('publications'))
+            ->assertOk()->assertSee('sampling procedure');
+        $this->actingAs($student)->get(route('deposit'))->assertOk()->assertSee($proposal->title);
+
+        /* Correcting it reuses the same holding rather than filing a second. */
+        $this->actingAs($student);
+        $deposit(['abstract' => 'Readings of dormitory water use, with the sampling procedure.'])
+            ->assertRedirect();
+        $this->assertSame(1, Paper::where('proposal_id', $proposal->id)->count());
+
+        $paper->refresh();
+        $this->assertSame('pending', $paper->status);
+        $this->assertNull($paper->decision_note, 'the old verdict does not follow the new deposit');
+
+        /* Rejection closes it, and a decided submission is not decided twice. */
+        $this->actingAs($adviser)->post(route('papers.decide', $paper), [
+            'decision' => 'rejected',
+            'note'     => 'The same ground is covered by an existing holding.',
+        ])->assertRedirect();
+        $this->assertSame('rejected', $paper->fresh()->status);
+
+        $this->actingAs($adviser)->post(route('papers.decide', $paper), [
+            'decision' => 'approved',
+        ])->assertForbidden();
+        $this->assertSame('rejected', $paper->fresh()->status);
+    }
+
     /** Nobody signed in is bounced to a page their role cannot open. */
     public function test_a_signed_in_user_visiting_the_login_page_lands_somewhere_allowed(): void
     {

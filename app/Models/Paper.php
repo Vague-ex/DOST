@@ -15,12 +15,13 @@ class Paper extends Model
         'title', 'authors', 'co_authors', 'adviser', 'keywords', 'year_published',
         'agency', 'category', 'abstract', 'file_path',
         'campus', 'college', 'subject_area', 'access_level',
-        'status', 'submitted_by', 'proposal_id',
+        'status', 'submitted_by', 'proposal_id', 'decision_note', 'decided_at',
     ];
 
     protected function casts(): array
     {
         return [
+            'decided_at' => 'datetime',
             'year_published' => 'integer',
             'views' => 'integer',
             'downloads' => 'integer',

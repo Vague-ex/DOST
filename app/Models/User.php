@@ -57,10 +57,11 @@ class User extends Authenticatable
         return $this->role === 'admin';
     }
 
-    /** Decides on proposed topics. "faculty" is the role's name in v1 data. */
+    /** Decides on proposed topics. A research adviser is a faculty member;
+     *  v1 had both names for the one role and the migration folded them. */
     public function isAdviser(): bool
     {
-        return in_array($this->role, ['adviser', 'faculty'], true);
+        return $this->role === 'adviser';
     }
 
     /** Reads the analytics and may decide on any proposal. */
