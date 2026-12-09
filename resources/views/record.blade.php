@@ -14,6 +14,12 @@
 @section('content')
 <div class="card">
   <div class="body">
+    @unless ($paper->status === 'approved')
+      <div class="flash warn" style="margin:0 0 12px">
+        This submission is awaiting approval. It is not in the public archive yet, and
+        only its depositor and the staff who review it can open this page.
+      </div>
+    @endunless
     <span class="tag tag-{{ $paper->access_level }}">{{ $paper->access_level }} record</span>
     <span class="tag">{{ $paper->subject_area }}</span>
     <h1 style="font-size:22px;margin:11px 0 6px">{{ $paper->title }}</h1>
@@ -94,32 +100,36 @@
   </div>
 </div>
 
-@unless ($paper->isWithheld())
-<div class="card">
-  <h2>Preview</h2>
+@if ($preview)
+<div class="card" id="document">
+  <h2>{{ $preview === 'document' ? 'The Deposited Document' : 'Preview' }}</h2>
   <div class="body">
     <p class="small muted" style="margin-top:0">
-      Title page and Chapter 1, readable without an account. The remaining chapters
-      are in the full document above.
+      @if ($preview === 'document')
+        The file as the depositor uploaded it. Read it here before deciding on the submission.
+      @else
+        Title page and Chapter 1, readable without an account. The remaining chapters
+        are in the full document above.
+      @endif
     </p>
     {{-- The viewer is a few hundred kilobytes of browser PDF machinery, so it
          loads when the reader asks for it, not on every record page. --}}
     <details class="reveal">
       <summary class="btn">
-        <span class="when-closed">Preview the first five pages</span>
-        <span class="when-open">Hide the preview</span>
+        <span class="when-closed">{{ $preview === 'document' ? 'Read the document' : 'Preview the first five pages' }}</span>
+        <span class="when-open">Hide the {{ $preview === 'document' ? 'document' : 'preview' }}</span>
       </summary>
       <iframe src="{{ route('preview', $paper) }}#view=FitH" loading="lazy"
               title="First five pages of {{ $paper->title }}"
               style="width:100%;height:560px;border:1px solid var(--line);border-radius:var(--radius-sm)"></iframe>
       <p class="small muted" style="margin-bottom:0">
-        <a href="{{ route('preview', $paper) }}" target="_blank" rel="noopener">Open the preview in a new tab</a>
+        <a href="{{ route('preview', $paper) }}" target="_blank" rel="noopener">Open it in a new tab</a>
         if it does not display here.
       </p>
     </details>
   </div>
 </div>
-@endunless
+@endif
 
 {{-- The Dublin Core tags are written into the head of every approved record
      whether or not this is open: the toggle only shows a reader what a

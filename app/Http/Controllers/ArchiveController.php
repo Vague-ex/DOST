@@ -75,8 +75,12 @@ class ArchiveController extends Controller
      */
     public function record(Paper $paper)
     {
-        abort_unless($paper->status === 'approved', 404);
-        $paper->increment('views');
+        abort_unless($paper->visibleTo(auth()->user()), 404);
+
+        /* A reviewer reading a submission is not a visit to the archive. */
+        if ($paper->status === 'approved') {
+            $paper->increment('views');
+        }
 
         $url = route('record', $paper);
         $dc = [
@@ -103,6 +107,13 @@ class ArchiveController extends Controller
             'url'       => $url,
             'jsonLd'    => $this->jsonLd($paper, $url),
             'requested' => $paper->isWithheld() ? $this->copyRequest($paper) : null,
+            /* 'document' while it is under review, the generated specimen once
+               it is in the archive, nothing where the author withheld it. */
+            'preview'   => match (true) {
+                $paper->status !== 'approved' => $this->documentPath($paper) ? 'document' : null,
+                $paper->isWithheld()          => null,
+                default                       => 'specimen',
+            },
         ]);
     }
 
@@ -140,7 +151,7 @@ class ArchiveController extends Controller
     /** Release of a full document, gated and logged. */
     public function download(Paper $paper)
     {
-        abort_unless($paper->status === 'approved', 404);
+        abort_unless($paper->visibleTo(auth()->user()), 404);
 
         if (! $paper->releasableTo(auth()->user())) {
             if (! auth()->check()) {
@@ -149,8 +160,8 @@ class ArchiveController extends Controller
             abort(403, 'The full document of this holding is withheld.');
         }
 
-        $path = storage_path('app/private/' . basename($paper->file_path ?: 'sample.pdf'));
-        abort_unless(is_file($path), 404, 'The deposited file is missing.');
+        $path = $this->documentPath($paper);
+        abort_unless($path !== null, 404, 'The deposited file is missing.');
 
         $paper->increment('downloads');
         ActivityLog::record('downloaded the full document of "' . \Str::limit($paper->title, 60) . '"');
@@ -206,12 +217,45 @@ class ArchiveController extends Controller
      */
     public function preview(Paper $paper)
     {
-        abort_unless($paper->status === 'approved' && ! $paper->isWithheld(), 404);
+        abort_unless($paper->visibleTo(auth()->user()), 404);
+
+        /* Under review, the deposited file itself: reading it is the whole
+           point of the approval queue, and the tier the author asked for is
+           not settled until the holding is approved. An approved holding shows
+           the generated five pages instead, so the tier still decides who gets
+           the document. */
+        if ($paper->status !== 'approved') {
+            $path = $this->documentPath($paper);
+            abort_unless($path !== null, 404, 'The deposited file is missing.');
+
+            return response()->file($path, ['Content-Type' => 'application/pdf']);
+        }
+
+        abort_if($paper->isWithheld(), 404);
 
         return response(PlaceholderPdf::build($this->previewPages($paper)), 200, [
             'Content-Type' => 'application/pdf',
             'Content-Disposition' => 'inline; filename="' . \Str::slug($paper->title) . '-preview.pdf"',
         ]);
+    }
+
+    /**
+     * Where a deposited document actually sits. An upload lands on the deposits
+     * disk; the seeded demo holdings share one placeholder in the directory
+     * above it. Looking in only one of the two is why an uploaded paper read as
+     * missing however it was reached.
+     */
+    private function documentPath(Paper $paper): ?string
+    {
+        $name = basename($paper->file_path ?: 'sample.pdf');
+
+        foreach (['app/private/deposits/', 'app/private/'] as $directory) {
+            if (is_file($path = storage_path($directory . $name))) {
+                return $path;
+            }
+        }
+
+        return null;
     }
 
     /** Title page, then Chapter 1 over four pages. */

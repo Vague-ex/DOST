@@ -73,15 +73,37 @@ class Paper extends Model
     /* ── tiered access (Objective 5) ─────────────────────────────────── */
 
     /**
+     * Who may open this holding at all. The archive is public from approval
+     * onward; before that the submission belongs to the person who deposited it
+     * and to the staff who have to read it in order to approve it.
+     */
+    public function visibleTo(?User $user): bool
+    {
+        if ($this->status === 'approved') {
+            return true;
+        }
+
+        return $user !== null && ($user->isStaff() || $this->submitted_by === $user->id);
+    }
+
+    /**
      * The description of every approved holding is public. Only the document is
      * tiered: a restricted holding is released to any authenticated institutional
      * user, a withheld one to no one but the administrator who holds custody.
      */
     public function releasableTo(?User $user): bool
     {
+        /* A submission still awaiting approval is released to whoever may see
+           it, whatever tier the author chose. Approving a document you are not
+           allowed to read is not a review. */
+        if ($this->status !== 'approved') {
+            return $this->visibleTo($user);
+        }
+
         if ($this->access_level === 'withheld') {
             return $user?->isAdmin() ?? false;
         }
+
         return $user !== null;
     }
 

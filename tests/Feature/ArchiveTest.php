@@ -212,6 +212,58 @@ class ArchiveTest extends TestCase
         $this->actingAs($student)->get(route('record', $open))->assertOk()->assertDontSee('Request a copy');
     }
 
+    /**
+     * The review path. A paper a student has just deposited is not approved
+     * yet, so none of the public guards let anyone near it - and the reviewer
+     * is the one person who has to read it before it can be approved.
+     */
+    public function test_a_reviewer_can_open_the_document_of_a_paper_awaiting_approval(): void
+    {
+        $student = $this->user('student');
+        $adviser = $this->user('adviser');
+        $proposal = \App\Models\Proposal::create([
+            'student_id' => $student->id,
+            'title'      => 'Attendance Monitoring System for a Barangay Health Station',
+            'abstract'   => 'A record of visits at a barangay health station.',
+            'adviser_id' => $adviser->id,
+            'college'    => 'College of Computer Studies',
+            'status'     => 'approved',
+        ]);
+
+        $this->actingAs($student)->post('/deposit', [
+            'proposal_id'    => $proposal->id,
+            'title'          => $proposal->title,
+            'authors'        => $student->name,
+            'adviser'        => $adviser->name,
+            'abstract'       => $proposal->abstract,
+            'kw1'            => 'attendance',
+            'kw2'            => 'barangay',
+            'consent'        => 'on',
+            'year_published' => 2026,
+            'campus'         => 'Talisay',
+            'college'        => 'College of Computer Studies',
+            'subject_area'   => 'Information Systems',
+            'category'       => 'Technological',
+            'access_level'   => 'restricted',
+            'document'       => \Illuminate\Http\UploadedFile::fake()->create('thesis.pdf', 40, 'application/pdf'),
+        ])->assertRedirect();
+
+        $paper = Paper::where('title', $proposal->title)->firstOrFail();
+        $this->assertSame('pending', $paper->status, 'a student deposit waits for approval');
+
+        /* The adviser who has to review it. */
+        $this->actingAs($adviser)->get(route('record', $paper))->assertOk();
+        $this->actingAs($adviser)->get(route('preview', $paper))->assertOk();
+        $this->actingAs($adviser)->get(route('download', $paper))->assertOk();
+        $this->actingAs($this->user('librarian'))->get(route('publications'))
+            ->assertOk()->assertSee($proposal->title);
+
+        /* And nobody else: an unapproved submission is not yet in the archive. */
+        $this->app['auth']->forgetGuards();
+        $this->get(route('record', $paper))->assertNotFound();
+        $this->get(route('preview', $paper))->assertNotFound();
+    }
+
     /** Nobody signed in is bounced to a page their role cannot open. */
     public function test_a_signed_in_user_visiting_the_login_page_lands_somewhere_allowed(): void
     {

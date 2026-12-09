@@ -50,8 +50,9 @@ php artisan serve
 
 Then open <http://127.0.0.1:8000>.
 
-It runs on SQLite by default, so `migrate` creates the database as a file inside the
-project. The seeder imports `database/seeders/chmsu-seed-holdings.json` — **300 simulated
+It runs on MySQL/MariaDB against the database `dost_repo`, which is what the XAMPP
+control panel and phpMyAdmin show. Start MySQL first and create the database before
+migrating. The seeder imports `database/seeders/chmsu-seed-holdings.json` — **300 simulated
 completed studies** across the eight Talisay colleges (CCS, CBMA, CAS, COED, CIT, CCJ,
 COE, CF), standing in for the retrospective encoding of the departmental filing cabinets.
 
@@ -59,11 +60,11 @@ The seed carries no abstracts, which is faithful to what encoding a filing cabin
 actually yields — a title, a year, an adviser and a college — and is why screening has to
 work on the title alone.
 
-### Running it on MySQL instead
+### Running it on SQLite instead
 
-The deployed system uses MySQL, and the application runs on either. To switch, uncomment
-the five `DB_` lines in `.env` and set `DB_CONNECTION=mysql`. Start MySQL first; if the
-database does not exist, `migrate` offers to create it — answer yes.
+The application runs on either. For a file-based database with nothing to install, set
+`DB_CONNECTION=sqlite` in `.env` and `migrate` creates it inside the project. The test
+suite always runs on in-memory SQLite, whatever `.env` says.
 
 Everything behaves identically on both. Where the two differ in SQL — the fulltext index,
 the quarterly grouping in the composition report, and the way the backup reads a table's

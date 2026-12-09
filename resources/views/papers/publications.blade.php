@@ -32,6 +32,9 @@
         <td><span class="tag tag-{{ $paper->status }}">{{ $paper->status === 'approved' ? 'approved' : 'for approval' }}</span></td>
         <td>
           @if ($paper->status === 'pending' && auth()->user()->isStaff())
+            {{-- Read before approving: the reviewer should not have to go
+                 looking for the file they are being asked to pass. --}}
+            <a class="btn btn-sm btn-outline" href="{{ route('record', $paper) }}#document">Read</a>
             <form method="post" action="{{ route('papers.approve', $paper) }}" style="display:inline">@csrf
               <button class="btn btn-sm">Approve</button>
             </form>
