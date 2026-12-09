@@ -177,6 +177,41 @@ class ArchiveTest extends TestCase
         $this->get(route('record', $withheld))->assertOk()->assertDontSee('First Five Pages');
     }
 
+    /**
+     * Asking for a withheld copy names the reader in the log, once however many
+     * times the button is pressed, and is closed to guests and to holdings that
+     * were never withheld in the first place.
+     */
+    public function test_a_reader_can_ask_the_adviser_for_a_withheld_copy(): void
+    {
+        $withheld = Paper::approved()->where('access_level', 'withheld')->firstOrFail();
+        $open = Paper::approved()->where('access_level', 'restricted')->firstOrFail();
+        $student = $this->user('student');
+
+        $this->get(route('record', $withheld))->assertOk()->assertSee('Sign in to request a copy');
+        $this->post(route('request-copy', $withheld))->assertRedirect(route('login'));
+
+        $this->actingAs($student)->post(route('request-copy', $withheld))
+            ->assertRedirect()
+            ->assertSessionHas('success');
+
+        $asked = fn () => \App\Models\ActivityLog::where('user_id', $student->id)
+            ->where('action', 'like', 'requested a copy of%')->count();
+        $this->assertSame(1, $asked());
+
+        /* A second press is not a second request. */
+        $this->actingAs($student)->post(route('request-copy', $withheld))
+            ->assertSessionHas('warn');
+        $this->assertSame(1, $asked());
+
+        $this->actingAs($student)->get(route('record', $withheld))
+            ->assertOk()->assertSee('You asked for a copy on')->assertDontSee('Request a copy</button>');
+
+        /* Nothing to request where the document is already released on sign-in. */
+        $this->actingAs($student)->post(route('request-copy', $open))->assertNotFound();
+        $this->actingAs($student)->get(route('record', $open))->assertOk()->assertDontSee('Request a copy');
+    }
+
     /** Nobody signed in is bounced to a page their role cannot open. */
     public function test_a_signed_in_user_visiting_the_login_page_lands_somewhere_allowed(): void
     {

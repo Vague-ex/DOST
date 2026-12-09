@@ -42,6 +42,10 @@ Route::middleware('auth')->group(function () {
     Route::get('/profile', [AuthController::class, 'profile'])->name('profile');
     Route::patch('/profile', [AuthController::class, 'updateProfile']);
 
+    /* Asking the adviser for a withheld document: a named reader, or nothing. */
+    Route::post('/record/{paper}/request-copy', [ArchiveController::class, 'requestCopy'])
+        ->name('request-copy');
+
     /* Any signed-in user may deposit and see their own submissions. */
     Route::get('/deposit', [DepositController::class, 'create'])->name('deposit');
     Route::post('/deposit', [DepositController::class, 'store']);

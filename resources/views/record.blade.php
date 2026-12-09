@@ -47,6 +47,28 @@
         through the {{ $paper->college }}, Carlos Hilado Memorial State University &ndash; {{ $paper->campus }} Campus.
         A withheld document is released by the author or adviser directly, not through this archive.
       </p>
+      {{-- The button records the ask; it sends no mail. The page says so. --}}
+      @auth
+        @if (auth()->user()->isAdmin())
+          {{-- The custodian releases it below rather than asking for it. --}}
+        @elseif ($requested)
+          <p class="small muted" style="margin:12px 0 0">
+            You asked for a copy on {{ $requested->created_at->format('d M Y') }}.
+            The request is in the research office&rsquo;s log.
+          </p>
+        @else
+          <form method="post" action="{{ route('request-copy', $paper) }}" style="margin-top:12px">
+            @csrf
+            <button class="btn">Request a copy</button>
+          </form>
+          <p class="small muted" style="margin:8px 0 0">
+            This records your name against the study in the research office&rsquo;s log.
+            No message is sent from here.
+          </p>
+        @endif
+      @else
+        <a class="btn" style="margin-top:12px" href="{{ route('login') }}">Sign in to request a copy</a>
+      @endauth
       @auth
         @if (auth()->user()->isAdmin())
           <p class="small muted" style="margin:12px 0 0">

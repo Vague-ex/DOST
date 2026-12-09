@@ -16,6 +16,9 @@ use Database\Seeders\ChmsuSeeder as Ref;
  */
 class ArchiveController extends Controller
 {
+    /** One wording, written once: the log line is also how a request is found again. */
+    private const COPY_REQUEST = 'requested a copy of ';
+
     public function home()
     {
         $approved = Paper::approved();
@@ -94,11 +97,12 @@ class ArchiveController extends Controller
         ];
 
         return view('record', [
-            'title'  => $paper->title,
-            'paper'  => $paper,
-            'dc'     => $dc,
-            'url'    => $url,
-            'jsonLd' => $this->jsonLd($paper, $url),
+            'title'     => $paper->title,
+            'paper'     => $paper,
+            'dc'        => $dc,
+            'url'       => $url,
+            'jsonLd'    => $this->jsonLd($paper, $url),
+            'requested' => $paper->isWithheld() ? $this->copyRequest($paper) : null,
         ]);
     }
 
@@ -154,6 +158,44 @@ class ArchiveController extends Controller
         return response()->download($path, \Str::slug($paper->title) . '.pdf', [
             'Content-Type' => 'application/pdf',
         ]);
+    }
+
+    /**
+     * A reader asking the adviser for a withheld document. The archive does not
+     * hold the document to release, so this records the ask where the research
+     * office reads it; the adviser still sends the copy directly.
+     *
+     * ponytail: the audit log is the store. A copy_requests table earns its
+     * place when the office wants states on these (sent, declined) rather than
+     * a list of who asked for what.
+     */
+    public function requestCopy(Paper $paper)
+    {
+        abort_unless($paper->status === 'approved' && $paper->isWithheld(), 404);
+
+        if ($this->copyRequest($paper)) {
+            return back()->with('warn', 'You have already asked for a copy of this study.');
+        }
+
+        ActivityLog::record(self::COPY_REQUEST . '"' . \Str::limit($paper->title, 60)
+            . '" from ' . $paper->adviser);
+
+        return back()->with('success', 'Your request is recorded. ' . $paper->adviser
+            . ' releases a withheld document directly, so expect the copy from the adviser '
+            . 'and not from this archive.');
+    }
+
+    /** The signed-in reader's own request for this study, if they made one. */
+    private function copyRequest(Paper $paper): ?ActivityLog
+    {
+        if (! $user = auth()->user()) {
+            return null;
+        }
+
+        return ActivityLog::where('user_id', $user->id)
+            ->where('action', 'like', self::COPY_REQUEST . '"' . \Str::limit($paper->title, 60) . '"%')
+            ->latest('id')
+            ->first();
     }
 
     /**
