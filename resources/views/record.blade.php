@@ -136,8 +136,8 @@
      crawler already reads. --}}
 <details class="reveal" style="margin-bottom:18px">
   <summary class="small" style="color:var(--green-ink);font-weight:600">
-    <span class="when-closed">Show the search engine tags</span>
-    <span class="when-open">Hide the search engine tags</span>
+    <span class="when-closed">Show tags</span>
+    <span class="when-open">Hide tags</span>
   </summary>
   <div class="panel">
     <p class="small muted" style="margin-top:0">
