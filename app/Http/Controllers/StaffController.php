@@ -29,7 +29,6 @@ class StaffController extends Controller
             'likes'       => Paper::sum('likes'),
             'approved'    => Paper::approved()->count(),
             'withheld'    => Paper::approved()->where('access_level', 'withheld')->count(),
-            'campuses'    => Paper::distinct()->count('campus'),
             'byCategory'  => Paper::select('category', DB::raw('SUM(views) as v'))
                                   ->groupBy('category')->orderByDesc('v')->get(),
             'downloaded'  => $top('downloads'),

@@ -12,8 +12,8 @@
   </div>
   <table>
     <tr>
-      <th>Title</th><th style="width:210px">Origin</th><th style="width:110px">Access</th>
-      <th style="width:120px">Remarks</th><th style="width:170px">Action</th>
+      <th>Title</th><th style="width:170px">Origin</th><th style="width:100px">Access</th>
+      <th style="width:110px">Remarks</th><th style="width:270px">Action</th>
     </tr>
     @foreach ($papers as $paper)
       <tr>
@@ -57,14 +57,14 @@
                 <span class="when-closed">Decide</span><span class="when-open">Cancel</span>
               </summary>
               <form method="post" action="{{ route('papers.decide', $paper) }}">@csrf
-                <select name="decision" required style="margin-bottom:6px">
+                <select name="decision" required style="margin-bottom:6px;width:100%">
                   <option value="approved">Approve &mdash; publish it to the archive</option>
                   <option value="returned">Return &mdash; the student corrects it and deposits again</option>
                   <option value="rejected">Reject &mdash; it does not enter the archive</option>
                 </select>
                 <textarea name="note" rows="3" maxlength="500"
                           placeholder="Why, in the student's words. Required unless you are approving."
-                          style="margin-bottom:6px"></textarea>
+                          style="margin-bottom:6px;width:100%;min-height:70px"></textarea>
                 <button class="btn btn-sm">Record the decision</button>
               </form>
             </details>

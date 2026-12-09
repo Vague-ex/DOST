@@ -35,17 +35,12 @@
 
 <div class="card">
   <h2>v2 Enhancement Indicators</h2>
-  <div class="stats cols-3">
+  <div class="stats cols-2">
     <div class="stat">
       <div class="label">Publicly discoverable records</div>
       <div class="value">{{ $approved }}</div>
       <div class="small muted">every approved description, {{ $withheld }} of them with the
         document withheld. Baseline under v1: 0 &mdash; an account was required to view anything</div>
-    </div>
-    <div class="stat">
-      <div class="label">Campuses represented</div>
-      <div class="value">{{ $campuses }}</div>
-      <div class="small muted">v1 recorded no campus or college of origin</div>
     </div>
     <div class="stat">
       <div class="label">Last verified backup</div>
