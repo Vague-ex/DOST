@@ -204,9 +204,7 @@ class SimilarityService
      * An L2-normalised TF-IDF vector with sublinear term frequency.
      *
      * Sublinear TF (1 + ln tf) is there because a title that says "inventory"
-     * three times is not three times as much about inventory. Normalising means
-     * the dot product of two vectors is their cosine, so a long abstract does
-     * not outscore a short title on length alone.
+     * three times is not three times as much about inventory.
      *
      * @param  array<int,string>  $terms
      * @param  array<string,float>  $idf
